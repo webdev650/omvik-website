@@ -16,6 +16,7 @@ export interface BlogPost {
   images: string[];
   author?: string;
   readTime?: string;
+  keywords?: string[];
 }
 
 export const BLOG_CATEGORIES = [
@@ -28,6 +29,252 @@ export const BLOG_CATEGORIES = [
 ] as const;
 
 export const INITIAL_BLOGS: BlogPost[] = [
+  {
+    slug: "north-vs-south-bhubaneswar-how-are-the-two-growth-stories-different",
+    category: "Market Trends",
+    date: "19 Oct 2026",
+    title: "North vs South Bhubaneswar: How Are the Two Growth Stories Different?",
+    excerpt:
+      "Bhubaneswar’s real estate market is evolving. Compare North Bhubaneswar's established infrastructure and consistent demand with South Bhubaneswar's emerging corridors and future growth runway.",
+    coverImage: "/images/blog-north-south-hero.jpg",
+    images: [
+      "/images/blog-north-south-hero.jpg",
+      "/images/north-bhubaneswar.jpg",
+      "/images/south-west-bhubaneswar.jpg",
+    ],
+    author: "OMVIK Research & Advisory",
+    readTime: "5 min read",
+    keywords: [
+      "North vs South Bhubaneswar",
+      "real estate market in Bhubaneswar",
+      "property investment in Bhubaneswar",
+      "best residential areas in Bhubaneswar",
+      "upcoming residential areas in Bhubaneswar",
+    ],
+    content: `
+      <p class="text-lg leading-relaxed text-stone-700 mb-6 font-light">
+        Bhubaneswar’s real estate market is evolving, creating new opportunities for homebuyers and property investors. From established residential hubs in the north to emerging development corridors in the south, the city is experiencing different patterns of residential demand, infrastructure development and buyer preferences.
+      </p>
+
+      <!-- Market Reality Check / Stat Callout -->
+      <div class="my-8 p-6 bg-gradient-to-r from-stone-900 to-[#12243e] rounded-2xl text-white shadow-lg border border-stone-800">
+        <div class="flex items-center gap-2 mb-3">
+          <span class="inline-block w-2.5 h-2.5 rounded-full bg-[#e8692b]"></span>
+          <span class="text-xs font-semibold uppercase tracking-widest text-[#e8692b]">Market Reality Check • February 2026 Report</span>
+        </div>
+        <p class="text-stone-200 text-sm sm:text-base leading-relaxed mb-6 font-light">
+          According to a February 2026 report citing <strong>PropEquity</strong>, residential property sales in Bhubaneswar declined by <strong>25%</strong> in 2025, while new housing launches fell by <strong>57%</strong>. This suggests a more selective market where buyers are becoming increasingly careful about pricing, location and long-term value.
+        </p>
+        <div class="grid grid-cols-2 gap-4 border-t border-stone-800 pt-4">
+          <div>
+            <div class="text-2xl sm:text-3xl font-light text-rose-400 font-mono">-25%</div>
+            <div class="text-xs text-stone-400 uppercase tracking-wider mt-1">Residential Sales (2025)</div>
+          </div>
+          <div>
+            <div class="text-2xl sm:text-3xl font-light text-amber-400 font-mono">-57%</div>
+            <div class="text-xs text-stone-400 uppercase tracking-wider mt-1">New Housing Launches</div>
+          </div>
+        </div>
+      </div>
+
+      <p class="leading-relaxed text-stone-700 mb-6">
+        Understanding the differences between North and South Bhubaneswar can help buyers make more informed property decisions.
+      </p>
+
+      <!-- SECTION 1: NORTH BHUBANESWAR -->
+      <div id="north-bhubaneswar" class="my-10">
+        <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-10 mb-4 border-b border-stone-200 pb-3">
+          North Bhubaneswar: Established Infrastructure and Consistent Demand
+        </h2>
+        
+        <p class="leading-relaxed text-stone-700 mb-4">
+          North Bhubaneswar, particularly areas around <strong>Patia, Chandrasekharpur and Raghunathpur</strong>, has developed into an important residential and commercial destination.
+        </p>
+        
+        <div class="my-6 rounded-2xl overflow-hidden shadow-md aspect-[16/9] relative bg-stone-100 border border-stone-200">
+          <img 
+            src="/images/north-bhubaneswar.jpg" 
+            alt="North Bhubaneswar IT Corridor and Commercial Hub" 
+            class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+            loading="lazy"
+          />
+        </div>
+
+        <p class="leading-relaxed text-stone-700 mb-4">
+          Its growth is supported by established educational institutions, healthcare facilities, shopping centres and access to employment hubs such as <strong>Infocity</strong>. These advantages make the region attractive to working professionals, families and buyers looking for convenient urban living.
+        </p>
+        
+        <p class="leading-relaxed text-stone-700 mb-4">
+          From a market perspective, established neighbourhoods offer buyers the opportunity to assess existing infrastructure, residential occupancy and nearby amenities before investing. Apartments, gated communities and independent houses cater to different budgets and lifestyle preferences.
+        </p>
+        
+        <div class="bg-amber-50/80 border-l-4 border-amber-500 p-4 rounded-r-xl my-6 text-sm text-stone-700 leading-relaxed">
+          <strong>Market Perspective:</strong> However, established locations may carry higher entry prices in certain micro-markets. Buyers should compare property values, rental potential and maintenance costs rather than assuming that every property in North Bhubaneswar guarantees strong returns.
+        </div>
+      </div>
+
+      <!-- SECTION 2: SOUTH BHUBANESWAR -->
+      <div id="south-bhubaneswar" class="my-10">
+        <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-10 mb-4 border-b border-stone-200 pb-3">
+          South Bhubaneswar: Emerging Locations and Future Potential
+        </h2>
+        
+        <p class="leading-relaxed text-stone-700 mb-4">
+          South Bhubaneswar presents a different growth story, with residential development extending into locations such as <strong>Sundarpada, Kalinga Nagar, Patrapada and Tamando</strong>.
+        </p>
+        
+        <div class="my-6 rounded-2xl overflow-hidden shadow-md aspect-[16/9] relative bg-stone-100 border border-stone-200">
+          <img 
+            src="/images/south-west-bhubaneswar.jpg" 
+            alt="South Bhubaneswar Emerging Residential Expansion" 
+            class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+            loading="lazy"
+          />
+        </div>
+
+        <p class="leading-relaxed text-stone-700 mb-4">
+          The broader expansion of Bhubaneswar, supported by infrastructure development and a growing employment base, is creating interest in emerging residential corridors. The <strong>NITI Aayog economic plan for the Bhubaneswar Cuttack Puri Paradeep region</strong> also highlights residential and infrastructure expansion across peripheral localities.
+        </p>
+        
+        <p class="leading-relaxed text-stone-700 mb-4">
+          These locations can appeal to buyers exploring residential plots, independent homes and properties with more space. Depending on the specific locality, buyers may also find options at different price points compared with established northern neighbourhoods.
+        </p>
+        
+        <div class="bg-blue-50/80 border-l-4 border-[#185FA5] p-4 rounded-r-xl my-6 text-sm text-stone-700 leading-relaxed">
+          <strong>Due Diligence Checklist:</strong> Nevertheless, future potential depends on more than planned infrastructure. Road access, drainage, utilities, land approvals and proximity to schools, hospitals and workplaces should be evaluated carefully before purchasing.
+        </div>
+      </div>
+
+      <!-- SECTION 3: COMPARATIVE ANALYSIS -->
+      <div id="market-comparison" class="my-10">
+        <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-10 mb-4 border-b border-stone-200 pb-3">
+          North vs South Bhubaneswar: What Does the Market Suggest?
+        </h2>
+        
+        <p class="leading-relaxed text-stone-700 mb-6">
+          The key difference lies in the factors influencing buyer decisions.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-8">
+          <div class="p-6 rounded-2xl bg-white border border-stone-200 shadow-sm hover:border-[#185FA5]/40 transition-colors">
+            <div class="inline-block text-[#185FA5] bg-[#185FA5]/10 text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full mb-3">
+              North Bhubaneswar
+            </div>
+            <h3 class="text-xl font-medium text-stone-900 mb-3">Established Ecosystem</h3>
+            <p class="text-stone-700 text-sm leading-relaxed mb-4">
+              North Bhubaneswar benefits from an established residential ecosystem, making it relevant for buyers who prioritise existing amenities, accessibility and potential rental demand.
+            </p>
+            <ul class="space-y-2 text-stone-600 text-xs">
+              <li class="flex items-center gap-2">✔ High rental occupancy from IT & universities</li>
+              <li class="flex items-center gap-2">✔ Complete civic infrastructure in place</li>
+              <li class="flex items-center gap-2">✔ Ready apartments & premium gated societies</li>
+            </ul>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-white border border-stone-200 shadow-sm hover:border-[#e8692b]/40 transition-colors">
+            <div class="inline-block text-[#e8692b] bg-[#e8692b]/10 text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full mb-3">
+              South Bhubaneswar
+            </div>
+            <h3 class="text-xl font-medium text-stone-900 mb-3">Developing Corridors</h3>
+            <p class="text-stone-700 text-sm leading-relaxed mb-4">
+              South Bhubaneswar offers opportunities to explore developing residential pockets, particularly for buyers considering land ownership, larger homes or a longer investment horizon.
+            </p>
+            <ul class="space-y-2 text-stone-600 text-xs">
+              <li class="flex items-center gap-2">✔ Greater scope for residential plots & duplexes</li>
+              <li class="flex items-center gap-2">✔ Value entry pricing in select micro-markets</li>
+              <li class="flex items-center gap-2">✔ High long-term capital appreciation runway</li>
+            </ul>
+          </div>
+        </div>
+
+        <blockquote class="p-5 bg-stone-50 rounded-2xl border-l-4 border-stone-400 my-6 font-light text-stone-700 text-base italic">
+          Neither region is automatically a better investment. Actual property prices and appreciation vary by project, neighbourhood, property type and purchase timing.
+        </blockquote>
+      </div>
+
+      <!-- SECTION 4: BUYER CONSIDERATIONS IN 2026 -->
+      <div id="buyer-considerations" class="my-10">
+        <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-10 mb-4 border-b border-stone-200 pb-3">
+          What Should Property Buyers Consider in 2026?
+        </h2>
+        
+        <p class="leading-relaxed text-stone-700 mb-6">
+          Three factors deserve particular attention in the current market:
+        </p>
+
+        <div class="space-y-4 my-6">
+          <div class="p-5 rounded-2xl bg-white border border-stone-200/90 shadow-sm flex items-start gap-4">
+            <span class="w-8 h-8 rounded-full bg-[#e8692b]/10 text-[#e8692b] font-semibold text-sm flex items-center justify-center shrink-0 mt-0.5">
+              1
+            </span>
+            <div>
+              <h4 class="font-medium text-stone-900 text-base mb-1">Evaluate Location-Specific Demand</h4>
+              <p class="text-stone-600 text-sm leading-relaxed">
+                Proximity to employment centres, educational institutions and essential services can influence both residential suitability and rental prospects.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-white border border-stone-200/90 shadow-sm flex items-start gap-4">
+            <span class="w-8 h-8 rounded-full bg-[#e8692b]/10 text-[#e8692b] font-semibold text-sm flex items-center justify-center shrink-0 mt-0.5">
+              2
+            </span>
+            <div>
+              <h4 class="font-medium text-stone-900 text-base mb-1">Distinguish Current Infrastructure from Future Plans</h4>
+              <p class="text-stone-600 text-sm leading-relaxed">
+                Proposed roads and commercial developments may support future growth, but their timelines and eventual impact are uncertain.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-white border border-stone-200/90 shadow-sm flex items-start gap-4">
+            <span class="w-8 h-8 rounded-full bg-[#e8692b]/10 text-[#e8692b] font-semibold text-sm flex items-center justify-center shrink-0 mt-0.5">
+              3
+            </span>
+            <div>
+              <h4 class="font-medium text-stone-900 text-base mb-1">Prioritise Legal Verification and Realistic Pricing</h4>
+              <p class="text-stone-600 text-sm leading-relaxed">
+                Check ownership documents, applicable approvals, project registration requirements and comparable properties before committing to a purchase.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONCLUSION -->
+      <div id="conclusion" class="my-10 pt-4">
+        <h2 class="text-2xl font-light uppercase tracking-wider text-stone-900 mb-4 border-b border-stone-200 pb-3">
+          Conclusion
+        </h2>
+        
+        <p class="leading-relaxed text-stone-700 mb-4">
+          North and South Bhubaneswar represent two different stages of urban development. North Bhubaneswar offers the advantages of established infrastructure and residential convenience, while emerging southern locations provide alternatives for buyers exploring space, land ownership and longer term possibilities.
+        </p>
+        
+        <p class="leading-relaxed text-stone-700 mb-4">
+          As the real estate market becomes more selective, the smarter approach is to evaluate individual localities rather than choosing a property based solely on its direction of growth.
+        </p>
+        
+        <p class="leading-relaxed text-stone-800 font-medium mb-6">
+          Ultimately, the right investment is one that aligns with your budget, lifestyle, risk tolerance and long term objectives.
+        </p>
+
+        <!-- SEO Topic Tags -->
+        <div class="mt-8 pt-6 border-t border-stone-200">
+          <div class="text-xs uppercase tracking-wider text-stone-400 font-semibold mb-3">
+            Related Topics & Keywords
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-stone-100 text-stone-700 text-xs px-3 py-1.5 rounded-full border border-stone-200">North vs South Bhubaneswar</span>
+            <span class="bg-stone-100 text-stone-700 text-xs px-3 py-1.5 rounded-full border border-stone-200">Real estate market in Bhubaneswar</span>
+            <span class="bg-stone-100 text-stone-700 text-xs px-3 py-1.5 rounded-full border border-stone-200">Property investment in Bhubaneswar</span>
+            <span class="bg-stone-100 text-stone-700 text-xs px-3 py-1.5 rounded-full border border-stone-200">Best residential areas in Bhubaneswar</span>
+            <span class="bg-stone-100 text-stone-700 text-xs px-3 py-1.5 rounded-full border border-stone-200">Upcoming residential areas in Bhubaneswar</span>
+          </div>
+        </div>
+      </div>
+    `,
+  },
   {
     slug: "understanding-bhubaneswar-by-locality-beginners-guide",
     category: "Residential",

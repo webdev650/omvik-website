@@ -35,13 +35,16 @@ export async function generateMetadata({
   return {
     title: `${blog.title} | OMVIK Realcon Blog`,
     description: blog.excerpt,
-    keywords: [
-      "Bhubaneswar real estate",
-      blog.category,
-      "OMVIK Realcon",
-      "property guide Bhubaneswar",
-      blog.title,
-    ],
+    keywords:
+      blog.keywords && blog.keywords.length > 0
+        ? blog.keywords
+        : [
+            "Bhubaneswar real estate",
+            blog.category,
+            "OMVIK Realcon",
+            "property guide Bhubaneswar",
+            blog.title,
+          ],
     openGraph: {
       title: blog.title,
       description: blog.excerpt,
