@@ -3,19 +3,13 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { BLOG_CATEGORIES, INITIAL_BLOGS, BlogPost } from "@/data/blogs";
+import { BLOG_CATEGORIES, getBlogsByCategory, BlogPost } from "@/data/blogs";
 
 export default function BlogListingClient() {
   const [activeCategory, setActiveCategory] = useState<string>("All");
 
-  // Filter blogs based on active category tab
-  const filteredBlogs: BlogPost[] =
-    activeCategory === "All"
-      ? INITIAL_BLOGS
-      : INITIAL_BLOGS.filter(
-          (blog) =>
-            blog.category.toLowerCase() === activeCategory.toLowerCase()
-        );
+  // Filter blogs based on active category tab (guaranteed sorted date-wise)
+  const filteredBlogs: BlogPost[] = getBlogsByCategory(activeCategory);
 
   const postCountText = `${filteredBlogs.length} ${
     filteredBlogs.length === 1 ? "POST" : "POSTS"

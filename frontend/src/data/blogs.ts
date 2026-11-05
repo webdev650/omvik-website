@@ -30,12 +30,161 @@ export const BLOG_CATEGORIES = [
 
 export const INITIAL_BLOGS: BlogPost[] = [
   {
+    slug: "what-makes-a-location-valuable",
+    category: "Guides",
+    date: "09 Nov 2026",
+    title: "What Makes a Location Valuable?",
+    excerpt:
+      "A beautiful house catches attention, but location determines your quality of life. Discover the key factors that make a property location truly valuable in Bhubaneswar.",
+    coverImage: "/images/bhubaneswar-hero.jpg",
+    images: [
+      "/images/bhubaneswar-hero.jpg",
+      "/images/central-bhubaneswar.jpg",
+    ],
+    author: "OMVIK Advisory",
+    readTime: "5 min read",
+    keywords: [
+      "What Makes a Location Valuable",
+      "property location in Bhubaneswar",
+      "real estate location value",
+      "best locations to buy property in Bhubaneswar",
+      "connectivity infrastructure Bhubaneswar",
+      "OMVIK Realcon property guide",
+    ],
+    content: `
+      <p class="text-lg leading-relaxed text-stone-700 mb-6 font-light">
+        When buying a property, one of the first things people consider is its location. A beautiful house may catch your attention, but what really matters is how comfortably you can live there. Are schools and hospitals nearby? Is the area well-connected? Will your daily commute be manageable? These are the questions that make location an important part of any property decision.
+      </p>
+
+      <p class="leading-relaxed text-stone-700 mb-6">
+        Whether you are planning to buy a home for your family or looking for a long-term investment, understanding the area around a property can help you make a better choice.
+      </p>
+
+      <div class="my-6 rounded-2xl overflow-hidden shadow-md aspect-[16/9] relative bg-stone-100 border border-stone-200">
+        <img 
+          src="/images/bhubaneswar-hero.jpg" 
+          alt="Prime Property Locations in Bhubaneswar" 
+          class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+          loading="lazy"
+        />
+      </div>
+
+      <!-- SECTION 1 -->
+      <div id="good-connectivity" class="my-10">
+        <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-10 mb-4 border-b border-stone-200 pb-3">
+          1. Good Connectivity Makes a Difference
+        </h2>
+        <p class="leading-relaxed text-stone-700 mb-4">
+          Nobody wants to spend hours travelling to work, school or the market. This is why properties with convenient access to major roads and public transport often attract more buyers.
+        </p>
+        <p class="leading-relaxed text-stone-700 mb-6">
+          A well-connected location makes everyday travel easier and helps residents reach important places without unnecessary delays. Before buying a property, check the road conditions, transport options and distance to the places you visit regularly.
+        </p>
+      </div>
+
+      <!-- SECTION 2 -->
+      <div id="everyday-facilities" class="my-10">
+        <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-10 mb-4 border-b border-stone-200 pb-3">
+          2. Everyday Facilities Add Value
+        </h2>
+        <p class="leading-relaxed text-stone-700 mb-4">
+          A good neighbourhood should make daily life easier. Access to grocery stores, hospitals, schools, pharmacies, and markets can make a property more practical for families.
+        </p>
+        <p class="leading-relaxed text-stone-700 mb-4">
+          For working professionals, nearby offices, restaurants and fitness centres may also be important. When essential facilities are within convenient reach, residents can spend less time travelling and more time on the things that matter.
+        </p>
+        <div class="bg-stone-50 p-5 rounded-2xl border border-stone-200 text-stone-700 text-sm leading-relaxed mb-6">
+          💡 <strong>Pro Tip:</strong> Before making a decision, explore the surrounding area instead of relying only on the amenities mentioned in a property advertisement.
+        </div>
+      </div>
+
+      <!-- SECTION 3 -->
+      <div id="infrastructure-growth" class="my-10">
+        <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-10 mb-4 border-b border-stone-200 pb-3">
+          3. Infrastructure Shapes Future Growth
+        </h2>
+        <p class="leading-relaxed text-stone-700 mb-4">
+          Roads, drainage, water supply, electricity, and public transport play an important role in the development of a neighbourhood. Areas with reliable infrastructure are generally more convenient for residents and can attract greater interest from homebuyers.
+        </p>
+        <p class="leading-relaxed text-stone-700 mb-4">
+          Upcoming infrastructure projects may also influence a location's potential. However, buyers should check whether these projects are officially approved and understand their current status.
+        </p>
+        <p class="leading-relaxed text-stone-700 mb-6">
+          An area being described as a future growth destination does not automatically mean property prices will increase. It is important to look at actual development and demand.
+        </p>
+      </div>
+
+      <!-- SECTION 4 -->
+      <div id="neighbourhood-environment" class="my-10">
+        <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-10 mb-4 border-b border-stone-200 pb-3">
+          4. The Neighbourhood Matters Too
+        </h2>
+        <p class="leading-relaxed text-stone-700 mb-4">
+          A property's value is not determined by its building alone. The surrounding environment also affects the experience of living there.
+        </p>
+        <p class="leading-relaxed text-stone-700 mb-4">
+          Clean roads, proper street lighting, less traffic congestion, green spaces and well-maintained surroundings can make a neighbourhood more appealing. Noise levels, drainage problems, and the condition of nearby roads are equally important.
+        </p>
+        <div class="bg-amber-50/80 border border-amber-200/80 rounded-2xl p-5 mb-6 text-stone-700 text-sm leading-relaxed">
+          🔍 <strong>Field Insight:</strong> If possible, visit the area at different times of the day. A location that looks peaceful in the afternoon may have heavy traffic during the evening. Seeing the neighbourhood for yourself can help you understand what living there would actually be like.
+        </div>
+      </div>
+
+      <!-- SECTION 5 -->
+      <div id="employment-hubs" class="my-10">
+        <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-10 mb-4 border-b border-stone-200 pb-3">
+          5. Employment and Business Hubs Attract Buyers
+        </h2>
+        <p class="leading-relaxed text-stone-700 mb-4">
+          Locations near IT parks, offices, educational institutions, and business centres may appeal to people who want to live closer to work or study.
+        </p>
+        <p class="leading-relaxed text-stone-700 mb-4">
+          This can support demand for nearby housing and encourage the development of shops, restaurants and other services. In a growing city like Bhubaneswar, employment hubs and expanding infrastructure can influence how buyers evaluate residential locations.
+        </p>
+        <p class="leading-relaxed text-stone-700 mb-6">
+          However, the actual benefit depends on factors such as connectivity, affordability, available housing and the facilities already present in the area.
+        </p>
+      </div>
+
+      <!-- SECTION 6 -->
+      <div id="beyond-todays-price" class="my-10">
+        <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-10 mb-4 border-b border-stone-200 pb-3">
+          6. Think Beyond Today's Price
+        </h2>
+        <p class="leading-relaxed text-stone-700 mb-4">
+          A property may seem affordable today, but buyers should also consider its long-term suitability. Compare prices in nearby areas, check the availability of essential services and understand the demand for similar properties.
+        </p>
+        <p class="leading-relaxed text-stone-700 mb-4">
+          If you are buying for investment, research rental demand and resale prospects rather than relying on promises of guaranteed returns.
+        </p>
+        <p class="leading-relaxed text-stone-700 mb-6">
+          Most importantly, choose a location that suits your needs. A property close to your workplace may be more useful to you than one in a developing area that requires a long daily commute.
+        </p>
+      </div>
+
+      <!-- CONCLUSION -->
+      <h2 class="text-2xl font-light uppercase tracking-wider text-stone-900 mt-12 mb-4 border-b border-stone-200 pb-3">
+        Conclusion
+      </h2>
+      <p class="leading-relaxed text-stone-700 mb-4">
+        A valuable location is one that offers more than a good address. It combines convenient connectivity, essential facilities, reliable infrastructure and a neighbourhood where people can live comfortably.
+      </p>
+      <p class="leading-relaxed text-stone-700 mb-4">
+        Before purchasing a property, take time to understand the area, explore its surroundings, and consider how it fits your future plans. The right location can make everyday life easier and help you make a more informed property decision.
+      </p>
+
+      <blockquote class="p-6 bg-stone-50 rounded-2xl border-l-4 border-[#e8692b] my-8 font-light text-stone-800 text-lg italic">
+        At <strong>Omvik Realcon</strong>, choosing a property begins with understanding what makes a location right for you. Because a good home is not just about the space you own, but also about the life you build around it.
+      </blockquote>
+    `,
+  },
+  {
     slug: "plot-vs-flat-vs-villa-which-type-of-property-is-right-for-your-needs",
     category: "Residential",
-    date: "30 Oct 2026",
+    date: "02 Nov 2026",
     title: "Plot vs Flat vs Villa: Which Type of Property Is Right for Your Needs?",
     excerpt:
-      "Buying a home in Bhubaneswar? Compare plots, flats, and villas across design freedom, community amenities, privacy, budget, maintenance, and long-term investment potential to choose the right fit.",
+      "Buying a home is one of the biggest decisions in life. Explore the core differences between a plot, flat, and villa in Bhubaneswar to choose the right fit for your budget, lifestyle, and future plans.",
     coverImage: "/images/services/vasundhara_gallery_1.png",
     images: [
       "/images/services/vasundhara_gallery_1.png",
@@ -43,7 +192,7 @@ export const INITIAL_BLOGS: BlogPost[] = [
       "/images/services/acre_bhoomi_gallery_1.png",
     ],
     author: "OMVIK Advisory",
-    readTime: "6 min read",
+    readTime: "5 min read",
     keywords: [
       "Plot vs Flat vs Villa",
       "residential property in Bhubaneswar",
@@ -55,29 +204,21 @@ export const INITIAL_BLOGS: BlogPost[] = [
     ],
     content: `
       <p class="text-lg leading-relaxed text-stone-700 mb-6 font-light">
-        Buying a home is one of the biggest decisions in life. It is not just about finding a place to live; it is about choosing a space that fits your lifestyle, financial plans and future needs.
+        Buying a home is one of the biggest decisions in life. It is not just about purchasing a property but finding a place that suits your lifestyle, budget and future plans. While some people dream of building their own house, others prefer the convenience of a flat or the comfort of a villa.
       </p>
 
       <p class="leading-relaxed text-stone-700 mb-6">
-        But when you start exploring residential properties, one question often comes up: <strong>Should you buy a plot, a flat or a villa?</strong>
-      </p>
-
-      <p class="leading-relaxed text-stone-700 mb-6">
-        Each option offers a different experience. A plot gives you the freedom to plan and build your own home. A flat offers convenience and a more organised community lifestyle. A villa provides greater privacy, space and the comfort of an independent home.
-      </p>
-
-      <p class="leading-relaxed text-stone-700 mb-8">
-        The right choice depends on what matters most to you. Let's understand the differences to help you make a more informed decision, especially if you are exploring residential property in Bhubaneswar.
+        If you are planning to buy a residential property in Bhubaneswar, understanding the differences between these options can help you make a better decision.
       </p>
 
       <!-- SECTION 1: PLOT -->
       <div id="buying-a-plot" class="my-10">
         <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-10 mb-4 border-b border-stone-200 pb-3">
-          1. Buying a Plot: Freedom to Build Your Own Home
+          1. Buying a Plot: Build Your Dream Home
         </h2>
         
         <p class="leading-relaxed text-stone-700 mb-4">
-          A residential plot gives you ownership of a piece of land on which you can build a house, subject to applicable approvals, regulations and development conditions. For buyers who have a clear vision of their dream home, purchasing a plot can be an attractive option.
+          A residential plot gives you the freedom to design and build a home according to your preferences. From deciding the number of rooms to planning a garden or an open terrace, you have greater control over your living space, subject to applicable building regulations.
         </p>
 
         <div class="my-6 rounded-2xl overflow-hidden shadow-md aspect-[16/9] relative bg-stone-100 border border-stone-200">
@@ -89,26 +230,14 @@ export const INITIAL_BLOGS: BlogPost[] = [
           />
         </div>
 
-        <h3 class="text-xl font-medium text-stone-900 mb-3">Why should you consider a plot?</h3>
-        <ul class="space-y-2 mb-6 pl-2 text-stone-700 leading-relaxed">
-          <li><strong>Freedom of design:</strong> You can plan the layout, number of floors, room sizes, garden and other features according to your needs, within the permitted rules.</li>
-          <li><strong>Flexible construction:</strong> You may purchase the land first and construct your home later, depending on your finances, approvals and the terms applicable to the property.</li>
-          <li><strong>Control over your living space:</strong> Unlike a flat, you have greater flexibility over how your house is designed and used.</li>
-          <li><strong>Long-term potential:</strong> Land in a suitable location may appreciate over time, depending on infrastructure development, demand, connectivity and other market conditions.</li>
-        </ul>
-
-        <div class="bg-amber-50/80 border border-amber-200/80 rounded-2xl p-5 mb-6">
-          <h4 class="text-sm font-semibold text-amber-900 uppercase tracking-wider mb-2">What should you keep in mind?</h4>
-          <p class="text-stone-700 text-sm leading-relaxed mb-3">
-            Buying a plot does not mean your home is ready. Construction costs, architectural planning, approvals, utilities and project management require additional time and money.
-          </p>
-          <p class="text-stone-700 text-sm leading-relaxed">
-            You must also verify the land title, permitted land use, access roads, encumbrances, and relevant development approvals before making a purchase.
-          </p>
-        </div>
-
-        <p class="text-stone-800 font-medium bg-stone-100 p-4 rounded-xl border border-stone-200">
-          📍 <strong>A plot may suit you if:</strong> You want to build your own home, prefer flexibility and are comfortable managing construction either now or in the future.
+        <p class="leading-relaxed text-stone-700 mb-4">
+          Another advantage is flexibility. You can purchase the land first and plan construction later, depending on your finances and requirements. However, buying a plot also means managing construction costs, approvals, architectural planning and the time needed to complete your home.
+        </p>
+        <p class="leading-relaxed text-stone-700 mb-4">
+          Before purchasing, check the land title, permitted land use, road access and relevant approvals.
+        </p>
+        <p class="text-stone-800 font-medium bg-stone-100 p-4 rounded-xl border border-stone-200 mb-6">
+          📍 <strong>A plot is ideal for:</strong> Buyers who want the freedom to build a customised home and have the time to plan its construction.
         </p>
       </div>
 
@@ -119,7 +248,7 @@ export const INITIAL_BLOGS: BlogPost[] = [
         </h2>
         
         <p class="leading-relaxed text-stone-700 mb-4">
-          A flat is a practical option for people who want a ready-made or under-construction home without managing the entire process of building a house from the ground up. Flats are often located in residential complexes that offer shared facilities and common spaces.
+          A flat is a practical choice for people who want a home without managing the construction process themselves. Depending on the project, you can choose a ready-to-move-in apartment or an under-construction property.
         </p>
 
         <div class="my-6 rounded-2xl overflow-hidden shadow-md aspect-[16/9] relative bg-stone-100 border border-stone-200">
@@ -131,26 +260,14 @@ export const INITIAL_BLOGS: BlogPost[] = [
           />
         </div>
 
-        <h3 class="text-xl font-medium text-stone-900 mb-3">Why should you consider a flat?</h3>
-        <ul class="space-y-2 mb-6 pl-2 text-stone-700 leading-relaxed">
-          <li><strong>Convenience:</strong> You can choose a ready-to-move-in property or purchase an under-construction home, depending on your requirements.</li>
-          <li><strong>Shared amenities:</strong> Depending on the project, facilities may include lifts, security, parking, landscaped areas, a gym or a community hall.</li>
-          <li><strong>Organised living:</strong> Maintenance of common areas is generally managed through the apartment association or appointed management arrangements.</li>
-          <li><strong>Different budget options:</strong> Flats are available in different sizes and configurations, allowing buyers to compare options based on their budget and preferred location.</li>
-        </ul>
-
-        <div class="bg-amber-50/80 border border-amber-200/80 rounded-2xl p-5 mb-6">
-          <h4 class="text-sm font-semibold text-amber-900 uppercase tracking-wider mb-2">What should you keep in mind?</h4>
-          <p class="text-stone-700 text-sm leading-relaxed mb-3">
-            Flats usually offer less freedom to modify the building's structure. You may also need to pay monthly maintenance charges and follow the rules of the residential society.
-          </p>
-          <p class="text-stone-700 text-sm leading-relaxed">
-            Before buying, review the carpet area, total price, parking arrangements, maintenance charges, builder credentials, possession timeline and applicable RERA registration.
-          </p>
-        </div>
-
-        <p class="text-stone-800 font-medium bg-stone-100 p-4 rounded-xl border border-stone-200">
-          🏢 <strong>A flat may suit you if:</strong> You prefer convenience, shared amenities, a community environment and a home that requires less individual construction management.
+        <p class="leading-relaxed text-stone-700 mb-4">
+          Many residential complexes offer facilities such as lifts, security, parking, landscaped areas, and community spaces. Flats are also available in different sizes, making them suitable for first-time homebuyers, working professionals and small families.
+        </p>
+        <p class="leading-relaxed text-stone-700 mb-4">
+          However, you should consider monthly maintenance charges, society rules, and limitations on structural changes. Before buying, check the carpet area, total cost, parking arrangements and possession date.
+        </p>
+        <p class="text-stone-800 font-medium bg-stone-100 p-4 rounded-xl border border-stone-200 mb-6">
+          🏢 <strong>A flat is a good choice for:</strong> Buyers who value convenience, shared amenities and a community-oriented lifestyle.
         </p>
       </div>
 
@@ -161,7 +278,7 @@ export const INITIAL_BLOGS: BlogPost[] = [
         </h2>
         
         <p class="leading-relaxed text-stone-700 mb-4">
-          A villa offers the experience of living in an independent or semi-independent residential home, often within a gated community. For families who value personal space and a more private lifestyle, a villa can be an appealing choice.
+          If you prefer more space and privacy, a villa may be the right option. Villas often feature multiple bedrooms, independent living areas and additional space for a garden, terrace or home office.
         </p>
 
         <div class="my-6 rounded-2xl overflow-hidden shadow-md aspect-[16/9] relative bg-stone-100 border border-stone-200">
@@ -173,197 +290,45 @@ export const INITIAL_BLOGS: BlogPost[] = [
           />
         </div>
 
-        <h3 class="text-xl font-medium text-stone-900 mb-3">Why should you consider a villa?</h3>
-        <ul class="space-y-2 mb-6 pl-2 text-stone-700 leading-relaxed">
-          <li><strong>More privacy:</strong> Villas generally offer greater separation from neighbouring households than flats.</li>
-          <li><strong>Additional space:</strong> Depending on the property, you may have multiple bedrooms, a private outdoor area, a terrace, or a garden.</li>
-          <li><strong>A comfortable family lifestyle:</strong> Villas can be suitable for families who need extra rooms, space for guests or a dedicated work from home area.</li>
-          <li><strong>A balance of independence and community:</strong> Villas in gated developments may combine private living spaces with shared security and community facilities.</li>
-        </ul>
-
-        <div class="bg-amber-50/80 border border-amber-200/80 rounded-2xl p-5 mb-6">
-          <h4 class="text-sm font-semibold text-amber-900 uppercase tracking-wider mb-2">What should you keep in mind?</h4>
-          <p class="text-stone-700 text-sm leading-relaxed mb-3">
-            Villas typically require a higher overall budget than many flats, although prices vary significantly by location, size and project.
-          </p>
-          <p class="text-stone-700 text-sm leading-relaxed">
-            Owners may also be responsible for more individual maintenance, including plumbing, painting, outdoor spaces and repairs. In gated communities, additional maintenance or association charges may apply.
-          </p>
-        </div>
-
-        <p class="text-stone-800 font-medium bg-stone-100 p-4 rounded-xl border border-stone-200">
-          🏡 <strong>A villa may suit you if:</strong> You want more space and privacy, have a suitable budget, and prefer an independent-home lifestyle.
+        <p class="leading-relaxed text-stone-700 mb-4">
+          For families, a villa can provide room to grow and greater flexibility in how different spaces are used. Villas within gated communities may also offer security and shared amenities while maintaining a more independent living experience.
+        </p>
+        <p class="leading-relaxed text-stone-700 mb-4">
+          However, villas generally require a higher budget than many flats in comparable locations. Maintenance, repairs, and outdoor upkeep can also add to the overall cost.
+        </p>
+        <p class="text-stone-800 font-medium bg-stone-100 p-4 rounded-xl border border-stone-200 mb-6">
+          🏡 <strong>A villa is suitable for:</strong> Buyers who prioritise privacy, space and the comfort of independent living.
         </p>
       </div>
 
-      <!-- SECTION 4: COMPARISON MATRIX -->
-      <div id="comparison" class="my-12">
+      <!-- SECTION 4: CONSIDERATIONS -->
+      <div id="what-to-consider" class="my-10">
         <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-10 mb-4 border-b border-stone-200 pb-3">
-          4. Plot vs Flat vs Villa: A Quick Comparison
+          4. What Should You Consider Before Buying?
         </h2>
 
         <p class="leading-relaxed text-stone-700 mb-6">
-          When comparing a plot, flat, and villa, the right choice depends on your budget, lifestyle and future plans:
+          Before choosing between a plot, flat, or villa, think about your budget, daily routine and future needs. Look beyond the advertised price and consider registration charges, construction expenses where applicable, maintenance, and other ownership costs.
         </p>
 
-        <div class="overflow-x-auto my-6">
-          <table class="w-full text-left border-collapse border border-stone-200 bg-white rounded-2xl overflow-hidden shadow-sm">
-            <thead>
-              <tr class="bg-stone-900 text-white text-xs uppercase tracking-wider">
-                <th class="p-4 border-b border-stone-800">Feature</th>
-                <th class="p-4 border-b border-stone-800">Plot</th>
-                <th class="p-4 border-b border-stone-800">Flat</th>
-                <th class="p-4 border-b border-stone-800">Villa</th>
-              </tr>
-            </thead>
-            <tbody class="text-stone-700 text-sm divide-y divide-stone-100">
-              <tr class="hover:bg-stone-50/60">
-                <td class="p-4 font-semibold text-stone-900">Design Freedom</td>
-                <td class="p-4 text-emerald-700 font-medium">Complete flexibility</td>
-                <td class="p-4 text-stone-500">Fixed layout / limited</td>
-                <td class="p-4 text-stone-700">Moderate to high</td>
-              </tr>
-              <tr class="hover:bg-stone-50/60">
-                <td class="p-4 font-semibold text-stone-900">Convenience</td>
-                <td class="p-4 text-stone-500">Requires construction</td>
-                <td class="p-4 text-emerald-700 font-medium">Ready / low hassle</td>
-                <td class="p-4 text-stone-700">Ready or custom built</td>
-              </tr>
-              <tr class="hover:bg-stone-50/60">
-                <td class="p-4 font-semibold text-stone-900">Shared Amenities</td>
-                <td class="p-4 text-stone-500">Self-arranged</td>
-                <td class="p-4 text-emerald-700 font-medium">Clubhouse, gym, security</td>
-                <td class="p-4 text-emerald-700 font-medium">Available in gated layouts</td>
-              </tr>
-              <tr class="hover:bg-stone-50/60">
-                <td class="p-4 font-semibold text-stone-900">Privacy & Space</td>
-                <td class="p-4 text-stone-700">Depends on design</td>
-                <td class="p-4 text-stone-500">Shared walls / common spaces</td>
-                <td class="p-4 text-emerald-700 font-medium">Maximum personal privacy</td>
-              </tr>
-              <tr class="hover:bg-stone-50/60">
-                <td class="p-4 font-semibold text-stone-900">Maintenance</td>
-                <td class="p-4 text-stone-700">Minimal until built</td>
-                <td class="p-4 text-stone-700">Monthly society charges</td>
-                <td class="p-4 text-stone-700">Individual + society upkeep</td>
-              </tr>
-              <tr class="hover:bg-stone-50/60">
-                <td class="p-4 font-semibold text-stone-900">Ideal Buyer</td>
-                <td class="p-4 text-stone-700">Custom home builders & investors</td>
-                <td class="p-4 text-stone-700">Working professionals & small families</td>
-                <td class="p-4 text-stone-700">Families desiring space & luxury</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <p class="leading-relaxed text-stone-700 mb-6">
-          While plots require construction if purchased as vacant land, flats and villas may be ready to move into or under construction, depending on their possession status. Ultimately, a plot may suit those who want to build a customised home, a flat may be ideal for those who value convenience and a villa may be the right choice for buyers who prioritise space, privacy and comfort.
-        </p>
-      </div>
-
-      <!-- SECTION 5: BUDGET & LIFESTYLE -->
-      <div id="fit-budget-lifestyle" class="my-10">
-        <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-10 mb-4 border-b border-stone-200 pb-3">
-          5. Which Property Type Fits Your Budget and Lifestyle?
-        </h2>
-        
-        <p class="leading-relaxed text-stone-700 mb-6">
-          The best property is not always the biggest or the most expensive. It is the one that makes sense for your current needs and future plans.
-        </p>
-
-        <div class="space-y-6 my-6">
-          <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
-            <h3 class="text-lg font-medium text-stone-900 mb-2">Choose a plot if you want flexibility</h3>
-            <p class="text-stone-700 leading-relaxed mb-3">
-              If you are planning to build a home according to your own preferences, a plot can give you more control over the design and construction timeline. It may also suit buyers who want to purchase land now and develop it later.
-            </p>
-            <p class="text-stone-500 text-sm">
-              <em>Tip: Calculate the total cost of land, construction, approvals, utilities and finishing before deciding what you can afford.</em>
-            </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6 text-stone-700 text-sm">
+          <div class="bg-white p-5 rounded-2xl border border-stone-200 shadow-sm">
+            <h3 class="text-stone-900 font-semibold mb-2">📍 Location &amp; Connectivity</h3>
+            <p>If you are exploring residential property in Bhubaneswar, check connectivity to workplaces, schools, hospitals, markets and other essential facilities.</p>
           </div>
-
-          <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
-            <h3 class="text-lg font-medium text-stone-900 mb-2">Choose a flat if you want convenience</h3>
-            <p class="text-stone-700 leading-relaxed mb-3">
-              If you have a busy work schedule or prefer a more managed residential environment, a flat may be the right fit. It can be particularly practical for smaller families, working professionals and first-time homebuyers.
-            </p>
-            <p class="text-stone-500 text-sm">
-              <em>Tip: Compare the total purchase cost with recurring maintenance expenses, and consider connectivity to your workplace, schools, hospitals, and everyday services.</em>
-            </p>
+          <div class="bg-white p-5 rounded-2xl border border-stone-200 shadow-sm">
+            <h3 class="text-stone-900 font-semibold mb-2">🏗️ Neighbourhood &amp; Infrastructure</h3>
+            <p>Consider the neighbourhood's existing infrastructure and verify claims about future development before committing.</p>
           </div>
-
-          <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
-            <h3 class="text-lg font-medium text-stone-900 mb-2">Choose a villa if you want more personal space</h3>
-            <p class="text-stone-700 leading-relaxed mb-3">
-              If you have a growing family or simply prefer an independent-home environment, a villa may better match your needs.
-            </p>
-            <p class="text-stone-500 text-sm">
-              <em>Tip: Consider not only the buying price but also ongoing maintenance, utilities, security and travel time to frequently visited locations.</em>
-            </p>
+          <div class="bg-white p-5 rounded-2xl border border-stone-200 shadow-sm">
+            <h3 class="text-stone-900 font-semibold mb-2">⚖️ Legal Verification</h3>
+            <p>Review ownership documents, land use, building approvals and applicable Odisha RERA requirements without exception.</p>
+          </div>
+          <div class="bg-white p-5 rounded-2xl border border-stone-200 shadow-sm">
+            <h3 class="text-stone-900 font-semibold mb-2">📈 Investment Reality</h3>
+            <p>Research local demand and realistic rental or resale prospects. Property values can change and appreciation is never guaranteed.</p>
           </div>
         </div>
-      </div>
-
-      <!-- SECTION 6: BHUBANESWAR CONSIDERATIONS -->
-      <div id="bhubaneswar-considerations" class="my-10">
-        <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-10 mb-4 border-b border-stone-200 pb-3">
-          6. What Should Homebuyers Consider in Bhubaneswar?
-        </h2>
-        
-        <p class="leading-relaxed text-stone-700 mb-6">
-          Bhubaneswar offers a variety of residential options, from apartments in established neighbourhoods to residential plots and villas in developing areas. Your choice should depend on your daily routine, budget and preferred lifestyle rather than location trends alone.
-        </p>
-
-        <p class="font-medium text-stone-900 mb-4">Before making a decision, consider these factors:</p>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8 text-stone-700 text-sm">
-          <div class="bg-stone-50 p-4 rounded-xl border border-stone-200">
-            <strong class="text-stone-900 block mb-1">Connectivity:</strong> Look at access to major roads, workplaces, educational institutions, hospitals and public transport.
-          </div>
-          <div class="bg-stone-50 p-4 rounded-xl border border-stone-200">
-            <strong class="text-stone-900 block mb-1">Neighbourhood development:</strong> Check whether the area has essential facilities and whether planned infrastructure is officially approved.
-          </div>
-          <div class="bg-stone-50 p-4 rounded-xl border border-stone-200">
-            <strong class="text-stone-900 block mb-1">Family requirements:</strong> Think about the space you need today and how those needs may change over the next five to ten years.
-          </div>
-          <div class="bg-stone-50 p-4 rounded-xl border border-stone-200">
-            <strong class="text-stone-900 block mb-1">Total cost of ownership:</strong> Include registration, applicable taxes and charges, maintenance, construction expenses and other costs beyond the advertised price.
-          </div>
-          <div class="bg-stone-50 p-4 rounded-xl border border-stone-200">
-            <strong class="text-stone-900 block mb-1">Legal verification:</strong> Check the title, approvals, land use, ownership documents, and applicable Odisha RERA requirements. For plots and villas, verify the specific project's legal status and the approvals relevant to that property.
-          </div>
-          <div class="bg-stone-50 p-4 rounded-xl border border-stone-200">
-            <strong class="text-stone-900 block mb-1">Future resale or rental needs:</strong> Consider the kind of buyer or tenant who may be interested in the property later. Future demand is influenced by location, pricing, property condition, and market conditions.
-          </div>
-        </div>
-
-        <p class="leading-relaxed text-stone-700 mb-6">
-          A property that matches your needs and is legally sound can be a more sensible choice than one selected purely because it appears to offer high returns.
-        </p>
-      </div>
-
-      <!-- SECTION 7: LONG-TERM INVESTMENT -->
-      <div id="long-term-investment" class="my-10">
-        <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-10 mb-4 border-b border-stone-200 pb-3">
-          7. Is a Plot, Flat, or Villa Better for Long-Term Investment?
-        </h2>
-        
-        <p class="leading-relaxed text-stone-700 mb-4">
-          All three property types can offer long-term value, but none guarantees appreciation.
-        </p>
-        <p class="leading-relaxed text-stone-700 mb-4">
-          <strong>Plots</strong> may benefit from land scarcity and infrastructure development, but their value depends heavily on location, legal status, accessibility, and actual demand.
-        </p>
-        <p class="leading-relaxed text-stone-700 mb-4">
-          <strong>Flats</strong> can offer rental opportunities in areas with employment centres, educational institutions, and everyday conveniences. However, building age, maintenance, available supply, and society rules can influence their long-term appeal.
-        </p>
-        <p class="leading-relaxed text-stone-700 mb-4">
-          <strong>Villas</strong> may attract buyers looking for space and privacy, but their higher purchase price and maintenance requirements can affect affordability and resale demand.
-        </p>
-        <p class="leading-relaxed text-stone-700 mb-6">
-          Instead of choosing a property type based only on expected appreciation, compare the purchase price, ongoing expenses, potential rental income, liquidity, and the amount of time you can hold the property.
-        </p>
       </div>
 
       <!-- CONCLUSION -->
@@ -371,17 +336,11 @@ export const INITIAL_BLOGS: BlogPost[] = [
         Conclusion
       </h2>
       <p class="leading-relaxed text-stone-700 mb-4">
-        So, plot vs flat vs villa—which one is right for you?
-      </p>
-      <p class="leading-relaxed text-stone-700 mb-4">
-        If you want to design and build your own home, a plot may be the better choice. If convenience and community living are your priorities, a flat may suit you. And if space, privacy, and independent living matter most, a villa could be the right fit.
-      </p>
-      <p class="leading-relaxed text-stone-700 mb-4">
-        There is no single answer for every homebuyer. The right decision comes from understanding your budget, lifestyle, family requirements, and long-term plans.
+        So, which property is right for you? A plot offers the freedom to build, a flat provides convenience and a villa brings more space and privacy. Each option has its advantages and the right choice depends on your budget, lifestyle and long-term plans.
       </p>
 
       <blockquote class="p-6 bg-stone-50 rounded-2xl border-l-4 border-[#e8692b] my-8 font-light text-stone-800 text-lg italic">
-        At <strong>Omvik Realcon</strong>, the goal is to help homebuyers look beyond the property itself and consider what makes a home suitable for their future. Because a good property decision is not just about buying real estate—it is about choosing a place where your life can grow comfortably.
+        At <strong>Omvik Realcon</strong>, choosing a home starts with understanding what matters most to you. After all, the right property is not just about owning a space; it is about finding a place where you can feel comfortable, create memories and build your future.
       </blockquote>
     `,
   },
@@ -913,6 +872,164 @@ export const INITIAL_BLOGS: BlogPost[] = [
     `,
   },
   {
+    slug: "what-is-rera-and-why-should-property-buyers-care",
+    category: "Guides",
+    date: "12 Oct 2026",
+    title: "What Is RERA and Why Should Property Buyers Care?",
+    excerpt:
+      "Buying a property is a big decision. RERA helps you make it with more confidence. Discover how RERA and ORERA protect property buyers in Bhubaneswar and Odisha.",
+    coverImage: "/images/blog-rera-hero.png",
+    images: ["/images/blog-rera-hero.png"],
+    author: "OMVIK Legal Insights",
+    readTime: "5 min read",
+    content: `
+      <p class="text-lg leading-relaxed text-stone-700 mb-6 font-light">
+        Buying a property is a big decision. RERA helps you make it with more confidence.
+      </p>
+
+      <p class="leading-relaxed text-stone-700 mb-6">
+        Buying a home is exciting. You start imagining the rooms, the neighbourhood, the view from the balcony and the life you will build there. But behind that excitement comes a long list of questions:
+      </p>
+
+      <ul class="list-disc list-inside space-y-2 text-stone-700 mb-6 pl-2 leading-relaxed">
+        <li>Is the project legally approved?</li>
+        <li>Will the property be delivered on time?</li>
+        <li>Is the developer providing what was promised?</li>
+        <li>What happens if something goes wrong?</li>
+      </ul>
+
+      <p class="leading-relaxed text-stone-700 mb-6">
+        This is where <strong>RERA</strong> becomes important. The Real Estate (Regulation and Development) Act, 2016, commonly known as RERA, was introduced to bring greater transparency, accountability and protection to the real estate sector in India.
+      </p>
+
+      <p class="leading-relaxed text-stone-700 mb-6">
+        For a first-time property buyer, understanding RERA can make the buying process considerably more informed.
+      </p>
+
+      <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-12 mb-6 border-b border-stone-200 pb-3">
+        What Exactly Is RERA?
+      </h2>
+
+      <p class="leading-relaxed text-stone-700 mb-6">
+        RERA is a law created to regulate the real estate sector and protect the interests of homebuyers. Under RERA, eligible real estate projects and real estate agents are required to register with the respective state's RERA authority before undertaking certain activities related to the sale of properties.
+      </p>
+
+      <p class="leading-relaxed text-stone-700 mb-6">
+        Every state has its own regulatory authority. In Odisha, the regulatory body is <strong>Odisha Real Estate Regulatory Authority (ORERA)</strong>.
+      </p>
+
+      <p class="text-base font-medium text-[#e8692b] bg-[#e8692b]/10 p-5 rounded-2xl border border-[#e8692b]/20 mb-8">
+        The basic idea is simple: <strong>Developers have responsibilities and property buyers have rights.</strong>
+      </p>
+
+      <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-12 mb-6 border-b border-stone-200 pb-3">
+        Why Was RERA Introduced?
+      </h2>
+
+      <p class="leading-relaxed text-stone-700 mb-6">
+        Before RERA, property buyers could face challenges such as project delays, changes in promised specifications, lack of transparency and unclear information about project approvals.
+      </p>
+
+      <p class="leading-relaxed text-stone-700 mb-6">
+        RERA was introduced to create a more organised framework for real estate transactions. It encourages developers to provide important project information and gives buyers a regulatory mechanism to approach in case of certain disputes. For someone investing their savings into a home, that transparency matters.
+      </p>
+
+      <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-12 mb-6 border-b border-stone-200 pb-3">
+        What Should Property Buyers Check?
+      </h2>
+
+      <p class="leading-relaxed text-stone-700 mb-6">
+        If you are planning to buy a residential property, don't just look at the brochure, sample flat or sales pitch. Take some time to verify the project's RERA information:
+      </p>
+
+      <div class="space-y-6 my-8">
+        <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
+          <h3 class="text-xl font-medium text-stone-900 mb-2">1. Check the RERA Registration</h3>
+          <p class="text-stone-700 leading-relaxed">
+            For a project that falls within the scope of RERA registration requirements, verify whether it is registered with the relevant state authority. You should be able to find important project information through the state's RERA portal. For Odisha properties, buyers can check project details through the <strong>ORERA</strong> system.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
+          <h3 class="text-xl font-medium text-stone-900 mb-2">2. Verify the Project Details</h3>
+          <p class="text-stone-700 leading-relaxed">
+            RERA registration can provide buyers with access to important information about a project. Depending on the project and information filed, this can include details about the promoter, project location, approvals, development timelines and other relevant disclosures. Compare this information with what you are being told by the developer.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
+          <h3 class="text-xl font-medium text-stone-900 mb-2">3. Pay Attention to the Possession Timeline</h3>
+          <p class="text-stone-700 leading-relaxed">
+            One of the biggest concerns for property buyers is delay. Before purchasing, understand the project's proposed completion and possession timeline. A promised possession date should not simply be taken verbally—review the relevant documentation and registered project details.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
+          <h3 class="text-xl font-medium text-stone-900 mb-2">4. Understand What You Are Buying</h3>
+          <p class="text-stone-700 leading-relaxed">
+            Property buyers should carefully review the specifications, carpet area, amenities, layout and other commitments associated with the property. Don't make a decision based only on a model apartment or promotional material. Read the agreement and understand what is actually being offered.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
+          <h3 class="text-xl font-medium text-stone-900 mb-2">5. Know That You Have a Regulatory Remedy</h3>
+          <p class="text-stone-700 leading-relaxed">
+            RERA does not mean that every property-related disagreement automatically disappears. However, it provides a regulatory framework through which eligible complaints can be addressed. If a buyer believes that a promoter or agent has violated applicable RERA provisions, the buyer can explore the complaint mechanism provided by the relevant state authority.
+          </p>
+        </div>
+      </div>
+
+      <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-12 mb-6 border-b border-stone-200 pb-3">
+        Does RERA Mean a Property Is Automatically Risk-Free?
+      </h2>
+
+      <p class="leading-relaxed text-stone-700 mb-6">
+        <strong>No.</strong> This is an important point for every buyer to understand.
+      </p>
+
+      <p class="leading-relaxed text-stone-700 mb-6">
+        RERA registration is an important checkpoint, but it should not be the only one. A property purchase involves several other aspects, including title verification, approvals, land ownership, financing, construction quality, location and the terms of the sale agreement.
+      </p>
+
+      <p class="leading-relaxed text-stone-700 mb-6">
+        For a major financial decision like buying a home, buyers should consider getting documents reviewed by an appropriate legal or property professional.
+      </p>
+
+      <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-12 mb-6 border-b border-stone-200 pb-3">
+        A Simple RERA Checklist for Buyers
+      </h2>
+
+      <p class="leading-relaxed text-stone-700 mb-4">Before booking a property, consider checking:</p>
+
+      <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8 text-stone-700 text-sm font-medium">
+        <li class="bg-stone-50 p-4 rounded-xl border border-stone-200 flex items-center gap-2">✔ RERA registration details</li>
+        <li class="bg-stone-50 p-4 rounded-xl border border-stone-200 flex items-center gap-2">✔ Promoter/developer information</li>
+        <li class="bg-stone-50 p-4 rounded-xl border border-stone-200 flex items-center gap-2">✔ Project approvals & disclosures</li>
+        <li class="bg-stone-50 p-4 rounded-xl border border-stone-200 flex items-center gap-2">✔ Project completion timeline</li>
+        <li class="bg-stone-50 p-4 rounded-xl border border-stone-200 flex items-center gap-2">✔ Carpet area & specifications</li>
+        <li class="bg-stone-50 p-4 rounded-xl border border-stone-200 flex items-center gap-2">✔ Agreement for Sale terms</li>
+        <li class="bg-stone-50 p-4 rounded-xl border border-stone-200 flex items-center gap-2">✔ Payment schedule</li>
+        <li class="bg-stone-50 p-4 rounded-xl border border-stone-200 flex items-center gap-2">✔ Cancellation & refund terms</li>
+      </ul>
+
+      <h2 class="text-2xl font-light uppercase tracking-wider text-stone-900 mt-12 mb-4 border-b border-stone-200 pb-3">
+        The Bottom Line
+      </h2>
+
+      <p class="leading-relaxed text-stone-700 mb-6">
+        Buying a property should be exciting but not confusing. RERA has helped create a more transparent regulatory framework for India's real estate sector and has given property buyers a stronger basis for understanding projects and exercising their rights.
+      </p>
+
+      <p class="leading-relaxed text-stone-700 mb-6">
+        But the smartest approach is still to verify, read and ask questions before you invest. Whether you are buying your first apartment, a plot or another type of residential property, don't be afraid to ask for documents and clarification. Because when it comes to your home and your hard earned money, being informed isn't an extra step. It is an essential one.
+      </p>
+
+      <p class="text-xs text-stone-400 italic mt-8 pt-4 border-t border-stone-200">
+        Note: This article is for general informational purposes and should not be treated as legal advice. RERA requirements and procedures can vary by project and state, so buyers should verify the latest information with the relevant authority or a qualified professional.
+      </p>
+    `,
+  },
+  {
     slug: "understanding-bhubaneswar-by-locality-beginners-guide",
     category: "Residential",
     date: "05 Oct 2026",
@@ -1085,175 +1202,29 @@ export const INITIAL_BLOGS: BlogPost[] = [
       </blockquote>
     `,
   },
-  {
-    slug: "what-is-rera-and-why-should-property-buyers-care",
-    category: "Guides",
-    date: "12 Oct 2026",
-    title: "What Is RERA and Why Should Property Buyers Care?",
-    excerpt:
-      "Buying a property is a big decision. RERA helps you make it with more confidence. Discover how RERA and ORERA protect property buyers in Bhubaneswar and Odisha.",
-    coverImage: "/images/blog-rera-hero.png",
-    images: ["/images/blog-rera-hero.png"],
-    author: "OMVIK Legal Insights",
-    readTime: "5 min read",
-    content: `
-      <p class="text-lg leading-relaxed text-stone-700 mb-6 font-light">
-        Buying a property is a big decision. RERA helps you make it with more confidence.
-      </p>
-
-      <p class="leading-relaxed text-stone-700 mb-6">
-        Buying a home is exciting. You start imagining the rooms, the neighbourhood, the view from the balcony and the life you will build there. But behind that excitement comes a long list of questions:
-      </p>
-
-      <ul class="list-disc list-inside space-y-2 text-stone-700 mb-6 pl-2 leading-relaxed">
-        <li>Is the project legally approved?</li>
-        <li>Will the property be delivered on time?</li>
-        <li>Is the developer providing what was promised?</li>
-        <li>What happens if something goes wrong?</li>
-      </ul>
-
-      <p class="leading-relaxed text-stone-700 mb-6">
-        This is where <strong>RERA</strong> becomes important. The Real Estate (Regulation and Development) Act, 2016, commonly known as RERA, was introduced to bring greater transparency, accountability and protection to the real estate sector in India.
-      </p>
-
-      <p class="leading-relaxed text-stone-700 mb-6">
-        For a first-time property buyer, understanding RERA can make the buying process considerably more informed.
-      </p>
-
-      <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-12 mb-6 border-b border-stone-200 pb-3">
-        What Exactly Is RERA?
-      </h2>
-
-      <p class="leading-relaxed text-stone-700 mb-6">
-        RERA is a law created to regulate the real estate sector and protect the interests of homebuyers. Under RERA, eligible real estate projects and real estate agents are required to register with the respective state's RERA authority before undertaking certain activities related to the sale of properties.
-      </p>
-
-      <p class="leading-relaxed text-stone-700 mb-6">
-        Every state has its own regulatory authority. In Odisha, the regulatory body is <strong>Odisha Real Estate Regulatory Authority (ORERA)</strong>.
-      </p>
-
-      <p class="text-base font-medium text-[#e8692b] bg-[#e8692b]/10 p-5 rounded-2xl border border-[#e8692b]/20 mb-8">
-        The basic idea is simple: <strong>Developers have responsibilities and property buyers have rights.</strong>
-      </p>
-
-      <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-12 mb-6 border-b border-stone-200 pb-3">
-        Why Was RERA Introduced?
-      </h2>
-
-      <p class="leading-relaxed text-stone-700 mb-6">
-        Before RERA, property buyers could face challenges such as project delays, changes in promised specifications, lack of transparency and unclear information about project approvals.
-      </p>
-
-      <p class="leading-relaxed text-stone-700 mb-6">
-        RERA was introduced to create a more organised framework for real estate transactions. It encourages developers to provide important project information and gives buyers a regulatory mechanism to approach in case of certain disputes. For someone investing their savings into a home, that transparency matters.
-      </p>
-
-      <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-12 mb-6 border-b border-stone-200 pb-3">
-        What Should Property Buyers Check?
-      </h2>
-
-      <p class="leading-relaxed text-stone-700 mb-6">
-        If you are planning to buy a residential property, don't just look at the brochure, sample flat or sales pitch. Take some time to verify the project's RERA information:
-      </p>
-
-      <div class="space-y-6 my-8">
-        <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
-          <h3 class="text-xl font-medium text-stone-900 mb-2">1. Check the RERA Registration</h3>
-          <p class="text-stone-700 leading-relaxed">
-            For a project that falls within the scope of RERA registration requirements, verify whether it is registered with the relevant state authority. You should be able to find important project information through the state's RERA portal. For Odisha properties, buyers can check project details through the <strong>ORERA</strong> system.
-          </p>
-        </div>
-
-        <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
-          <h3 class="text-xl font-medium text-stone-900 mb-2">2. Verify the Project Details</h3>
-          <p class="text-stone-700 leading-relaxed">
-            RERA registration can provide buyers with access to important information about a project. Depending on the project and information filed, this can include details about the promoter, project location, approvals, development timelines and other relevant disclosures. Compare this information with what you are being told by the developer.
-          </p>
-        </div>
-
-        <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
-          <h3 class="text-xl font-medium text-stone-900 mb-2">3. Pay Attention to the Possession Timeline</h3>
-          <p class="text-stone-700 leading-relaxed">
-            One of the biggest concerns for property buyers is delay. Before purchasing, understand the project's proposed completion and possession timeline. A promised possession date should not simply be taken verbally—review the relevant documentation and registered project details.
-          </p>
-        </div>
-
-        <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
-          <h3 class="text-xl font-medium text-stone-900 mb-2">4. Understand What You Are Buying</h3>
-          <p class="text-stone-700 leading-relaxed">
-            Property buyers should carefully review the specifications, carpet area, amenities, layout and other commitments associated with the property. Don't make a decision based only on a model apartment or promotional material. Read the agreement and understand what is actually being offered.
-          </p>
-        </div>
-
-        <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
-          <h3 class="text-xl font-medium text-stone-900 mb-2">5. Know That You Have a Regulatory Remedy</h3>
-          <p class="text-stone-700 leading-relaxed">
-            RERA does not mean that every property-related disagreement automatically disappears. However, it provides a regulatory framework through which eligible complaints can be addressed. If a buyer believes that a promoter or agent has violated applicable RERA provisions, the buyer can explore the complaint mechanism provided by the relevant state authority.
-          </p>
-        </div>
-      </div>
-
-      <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-12 mb-6 border-b border-stone-200 pb-3">
-        Does RERA Mean a Property Is Automatically Risk-Free?
-      </h2>
-
-      <p class="leading-relaxed text-stone-700 mb-6">
-        <strong>No.</strong> This is an important point for every buyer to understand.
-      </p>
-
-      <p class="leading-relaxed text-stone-700 mb-6">
-        RERA registration is an important checkpoint, but it should not be the only one. A property purchase involves several other aspects, including title verification, approvals, land ownership, financing, construction quality, location and the terms of the sale agreement.
-      </p>
-
-      <p class="leading-relaxed text-stone-700 mb-6">
-        For a major financial decision like buying a home, buyers should consider getting documents reviewed by an appropriate legal or property professional.
-      </p>
-
-      <h2 class="text-2xl sm:text-3xl font-light uppercase tracking-wider text-stone-900 mt-12 mb-6 border-b border-stone-200 pb-3">
-        A Simple RERA Checklist for Buyers
-      </h2>
-
-      <p class="leading-relaxed text-stone-700 mb-4">Before booking a property, consider checking:</p>
-
-      <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8 text-stone-700 text-sm font-medium">
-        <li class="bg-stone-50 p-4 rounded-xl border border-stone-200 flex items-center gap-2">✔ RERA registration details</li>
-        <li class="bg-stone-50 p-4 rounded-xl border border-stone-200 flex items-center gap-2">✔ Promoter/developer information</li>
-        <li class="bg-stone-50 p-4 rounded-xl border border-stone-200 flex items-center gap-2">✔ Project approvals & disclosures</li>
-        <li class="bg-stone-50 p-4 rounded-xl border border-stone-200 flex items-center gap-2">✔ Project completion timeline</li>
-        <li class="bg-stone-50 p-4 rounded-xl border border-stone-200 flex items-center gap-2">✔ Carpet area & specifications</li>
-        <li class="bg-stone-50 p-4 rounded-xl border border-stone-200 flex items-center gap-2">✔ Agreement for Sale terms</li>
-        <li class="bg-stone-50 p-4 rounded-xl border border-stone-200 flex items-center gap-2">✔ Payment schedule</li>
-        <li class="bg-stone-50 p-4 rounded-xl border border-stone-200 flex items-center gap-2">✔ Cancellation & refund terms</li>
-      </ul>
-
-      <h2 class="text-2xl font-light uppercase tracking-wider text-stone-900 mt-12 mb-4 border-b border-stone-200 pb-3">
-        The Bottom Line
-      </h2>
-
-      <p class="leading-relaxed text-stone-700 mb-6">
-        Buying a property should be exciting but not confusing. RERA has helped create a more transparent regulatory framework for India's real estate sector and has given property buyers a stronger basis for understanding projects and exercising their rights.
-      </p>
-
-      <p class="leading-relaxed text-stone-700 mb-6">
-        But the smartest approach is still to verify, read and ask questions before you invest. Whether you are buying your first apartment, a plot or another type of residential property, don't be afraid to ask for documents and clarification. Because when it comes to your home and your hard earned money, being informed isn't an extra step. It is an essential one.
-      </p>
-
-      <p class="text-xs text-stone-400 italic mt-8 pt-4 border-t border-stone-200">
-        Note: This article is for general informational purposes and should not be treated as legal advice. RERA requirements and procedures can vary by project and state, so buyers should verify the latest information with the relevant authority or a qualified professional.
-      </p>
-    `,
-  },
 ];
 
+function parseBlogDate(dateStr: string): number {
+  if (!dateStr) return 0;
+  if (dateStr.includes("/")) {
+    const [day, month, year] = dateStr.split("/").map(Number);
+    return new Date(year, month - 1, day).getTime();
+  }
+  return new Date(dateStr).getTime() || 0;
+}
+
 export function getAllBlogs(): BlogPost[] {
-  return INITIAL_BLOGS;
+  return [...INITIAL_BLOGS].sort(
+    (a, b) => parseBlogDate(b.date) - parseBlogDate(a.date)
+  );
 }
 
 export function getBlogsByCategory(category: string): BlogPost[] {
+  const blogs = getAllBlogs();
   if (!category || category === "All") {
-    return INITIAL_BLOGS;
+    return blogs;
   }
-  return INITIAL_BLOGS.filter(
+  return blogs.filter(
     (blog) => blog.category.toLowerCase() === category.toLowerCase()
   );
 }
