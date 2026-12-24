@@ -54,7 +54,7 @@ export default function AboutOverview() {
     }, []);
 
     return (
-        <section className="relative w-full py-20 sm:py-24 md:py-28 overflow-hidden bg-[#FDFCFB]">
+        <section className="relative w-full py-14 sm:py-16 md:py-20 overflow-hidden bg-[#FDFCFB]">
 
             {/* 🔥 ROTATING KONARK CHAKRA — always rendered, size/opacity adjusted for mobile */}
             <motion.div
@@ -92,13 +92,13 @@ export default function AboutOverview() {
                     initial={{ opacity: 0, y: 40 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 1 }}
-                    className="text-center mb-12 sm:mb-16 md:mb-20"
+                    className="text-center mb-10 sm:mb-12 md:mb-14"
                 >
 
 
 
 {/* 🌌 COSMIC ORBIT HEADING */}
-<div className="relative flex justify-center items-center mb-12">
+<div className="relative flex justify-center items-center mb-8">
 
   
 
@@ -126,12 +126,12 @@ export default function AboutOverview() {
                
       
 
-                    <p className="text-lg text-black mb-6 leading-relaxed font-light">
+                    <p className="text-base sm:text-lg text-black mb-4 leading-normal font-light max-w-4xl mx-auto">
                         More than real estate, Omvik is a commitment to the land and the people of Odisha.
                         Rooted in the values of trust, integrity, and respect for heritage, we create spaces where families can grow and futures can flourish.
                     </p>
 
-                    <p className="text-lg text-black mb-10 leading-relaxed font-light">
+                    <p className="text-base sm:text-lg text-black mb-6 leading-normal font-light max-w-4xl mx-auto">
                         With every project, we strive to honour the spirit of this land while offering opportunities that bring security, prosperity, and peace of mind.
                     </p>
                 </motion.div>

@@ -17,17 +17,17 @@ export default function Footer() {
         <footer className="relative w-full bg-[#FDFCFB] overflow-hidden border-t border-black/5" suppressHydrationWarning>
 
             {/* Footer CTA Section */}
-            <div className="w-full bg-[#0a1628] px-6 py-20 md:py-28 text-center relative overflow-hidden">
+            <div className="w-full bg-[#0a1628] px-6 py-14 md:py-20 text-center relative overflow-hidden">
                 {/* Subtle background texture */}
                 <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_rgba(255,255,255,0.04)_0%,_transparent_70%)] pointer-events-none" />
 
                 <div className="relative z-10 max-w-4xl mx-auto">
 
-                    <h2 className="font-clagio font-medium text-white leading-[1.05] tracking-[0.03em] text-2xl sm:text-3xl md:text-4xl lg:text-5xl mb-6">
+                    <h2 className="font-clagio font-medium text-white leading-[1.05] tracking-[0.03em] text-2xl sm:text-3xl md:text-4xl lg:text-5xl mb-4">
     Ready to Turn Your Land Into a Legacy With OMVIK?
 </h2>
                     
-                    <p className="text-white/60 font-light text-base sm:text-lg max-w-2xl mx-auto mb-12 leading-relaxed text-center">
+                    <p className="text-white/60 font-light text-base sm:text-lg max-w-2xl mx-auto mb-8 leading-normal text-center">
     Have land to offer? Partner with OMVIK and unlock its true potential.<br />
     We work closely with property owners to develop premium spaces that deliver value, security, and lasting impact.<br />
     Register your property today and take the first step toward a rewarding partnership.
@@ -216,7 +216,14 @@ export default function Footer() {
                 </div>
 
                 <div className="pt-10 border-t border-black/5 flex flex-col md:flex-row justify-between items-center text-[11px] text-black/40 font-clagio uppercase tracking-[0.2em] space-y-6 md:space-y-0 text-center">
-                    <p>© {year} OMVIK Developers</p>
+                    <a
+                        href="https://www.illusorydesignstudios.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:text-black transition-colors"
+                    >
+                        Developed by Illusory
+                    </a>
                     <div className="flex space-x-6">
                         <Link href="#" className="hover:text-black transition-colors">Privacy Policy</Link>
                         <span className="opacity-20">|</span>

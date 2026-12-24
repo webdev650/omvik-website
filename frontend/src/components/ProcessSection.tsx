@@ -114,7 +114,7 @@ function ProcessCard({ step, index, isMobile }: { step: typeof steps[0], index: 
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         transition={{ delay: 0.5 }}
-        className="text-black/70 font-light leading-relaxed"
+        className="text-black/70 font-light leading-normal text-sm sm:text-base"
       >
         {step.description}
       </motion.p>
@@ -133,17 +133,17 @@ export default function ProcessSection() {
   }, []);
 
   return (
-    <section className="relative w-full py-24 bg-[#FDFCFB] px-6 overflow-hidden">
+    <section className="relative w-full py-14 md:py-20 bg-[#FDFCFB] px-6 overflow-hidden">
       <div className="max-w-7xl mx-auto">
 
         {/* HEADING */}
-        <div className="text-center mb-16 px-4">
+        <div className="text-center mb-10 px-4">
           <motion.h2
             initial={{ opacity: 0, y: 40, filter: "blur(6px)" }}
             whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
             transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
             viewport={{ once: true }}
-            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-black font-clagio font-medium mb-6 tracking-[0.04em] leading-[1.1]"
+            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-black font-clagio font-medium mb-4 tracking-[0.04em] leading-[1.1]"
           >
             THE OMVIK WAY
           </motion.h2>
@@ -152,7 +152,7 @@ export default function ProcessSection() {
             initial={{ width: 0 }}
             whileInView={{ width: 64 }}
             transition={{ duration: 0.8, delay: 0.3 }}
-            className="h-[2px] bg-black/10 mx-auto mb-16"
+            className="h-[2px] bg-black/10 mx-auto mb-10"
           />
         </div>
 

@@ -189,8 +189,8 @@ export default function ServicesScroller() {
   };
 
   return (
-    <section className="relative w-full py-24 md:py-28 overflow-hidden bg-[#FDFCFB]">
-      <div className="max-w-7xl mx-auto px-6 text-center mb-12 md:mb-16">
+    <section className="relative w-full py-14 md:py-20 overflow-hidden bg-[#FDFCFB]">
+      <div className="max-w-7xl mx-auto px-6 text-center mb-8 md:mb-10">
         {/* HEADING */}
         <motion.h2
           initial={{ opacity: 0, scale: 0.95 }}
@@ -218,7 +218,7 @@ export default function ServicesScroller() {
           whileInView="visible"
           viewport={{ once: true }}
           transition={{ staggerChildren: 0.04 }}
-          className="mt-6 text-black/60 text-lg max-w-3xl mx-auto leading-relaxed"
+          className="mt-4 text-black/60 text-base sm:text-lg max-w-3xl mx-auto leading-normal"
         >
           {`At OMVIK, every space is thoughtfully envisioned to reflect purpose and long-term value. From residential communities to commercial landmarks, our developments are designed to enhance lifestyles while offering enduring investment potential.`
             .split(" ")

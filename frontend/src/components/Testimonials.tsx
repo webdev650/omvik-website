@@ -142,19 +142,19 @@ export default function Testimonials() {
   return (
     <>
       {/* ── Testimonials ─────────────────────────────────────── */}
-      <section className="w-full py-16 md:py-24" style={{ background: "#F9F6F1" }}>
+      <section className="w-full py-10 md:py-14" style={{ background: "#F9F6F1" }}>
         <div className="max-w-4xl mx-auto px-6">
 
           {/* Header */}
-          <div className="text-center mb-14">
+          <div className="text-center mb-8">
             <p
-              className="font-poppins text-xs uppercase tracking-[0.18em] mb-4"
+              className="font-poppins text-[11px] uppercase tracking-[0.18em] mb-2"
               style={{ color: "#B8916A" }}
             >
               Client Testimonials
             </p>
             <h2
-              className="font-playfair text-4xl md:text-5xl font-normal"
+              className="font-playfair text-2xl sm:text-3xl md:text-4xl font-normal"
               style={{ color: "#1C1812" }}
             >
               Voices of{" "}
@@ -163,38 +163,38 @@ export default function Testimonials() {
               </span>
             </h2>
             <div
-              className="w-12 h-px mx-auto mt-5"
+              className="w-10 h-px mx-auto mt-3"
               style={{ background: "#C5A059", opacity: 0.5 }}
             />
           </div>
 
           {/* Card */}
-          <div className="relative max-w-3xl mx-auto">
+          <div className="relative max-w-2xl mx-auto">
             <div
               key={animKey}
-              className="relative bg-white rounded-2xl px-10 md:px-16 py-12 text-center transition-shadow duration-300 hover:shadow-lg"
+              className="relative bg-white rounded-2xl px-6 sm:px-10 py-7 md:py-8 text-center transition-shadow duration-300 hover:shadow-md"
               style={{ border: "1px solid rgba(197,160,89,0.18)", animation: "fadeUp 0.45s ease both" }}
               onMouseEnter={() => setIsHovered(true)}
               onMouseLeave={() => setIsHovered(false)}
             >
               <span
-                className="font-playfair absolute top-2 left-8 leading-none select-none pointer-events-none"
-                style={{ fontSize: 96, color: "#C5A059", opacity: 0.15 }}
+                className="font-playfair absolute top-1 left-5 leading-none select-none pointer-events-none"
+                style={{ fontSize: 64, color: "#C5A059", opacity: 0.14 }}
               >
                 &ldquo;
               </span>
 
               {/* Star Rating */}
-              <div className="flex items-center justify-center gap-1 mb-4 relative z-10">
+              <div className="flex items-center justify-center gap-1 mb-2.5 relative z-10">
                 {Array.from({ length: testimonials[currentIndex].rating || 5 }).map((_, i) => (
-                  <Star key={i} size={16} fill="#C5A059" color="#C5A059" />
+                  <Star key={i} size={13} fill="#C5A059" color="#C5A059" />
                 ))}
               </div>
 
               {/* Highlight Tag line */}
               {testimonials[currentIndex].highlight && (
                 <p
-                  className="font-poppins text-xs font-semibold uppercase tracking-wider mb-4"
+                  className="font-poppins text-[11px] font-semibold uppercase tracking-wider mb-2.5"
                   style={{ color: "#C5A059" }}
                 >
                   &ldquo;{testimonials[currentIndex].highlight}&rdquo;
@@ -202,21 +202,21 @@ export default function Testimonials() {
               )}
 
               <p
-                className="font-playfair italic text-xl md:text-2xl leading-relaxed mb-8 relative z-10"
+                className="font-playfair italic text-base sm:text-lg leading-relaxed mb-5 relative z-10"
                 style={{ color: "#2C2418" }}
               >
                 {testimonials[currentIndex].text}
               </p>
 
-              <div className="w-8 h-px mx-auto mb-5" style={{ background: "#C5A059" }} />
+              <div className="w-6 h-px mx-auto mb-3" style={{ background: "#C5A059" }} />
               <p
-                className="font-poppins font-semibold text-sm tracking-wide mb-1"
+                className="font-poppins font-semibold text-xs sm:text-sm tracking-wide mb-0.5"
                 style={{ color: "#1C1812" }}
               >
                 {testimonials[currentIndex].name}
               </p>
               <p
-                className="font-poppins text-[11px] uppercase tracking-widest"
+                className="font-poppins text-[10px] uppercase tracking-widest"
                 style={{ color: "#B8916A" }}
               >
                 {testimonials[currentIndex].role} • {testimonials[currentIndex].location}
@@ -224,17 +224,17 @@ export default function Testimonials() {
             </div>
 
             {/* Navigation */}
-            <div className="flex items-center justify-center gap-6 mt-10">
+            <div className="flex items-center justify-center gap-4 mt-5">
               <button
                 onClick={prevSlide}
                 aria-label="Previous"
                 suppressHydrationWarning
-                className="w-10 h-10 rounded-full flex items-center justify-center transition-all duration-200"
+                className="w-8 h-8 rounded-full flex items-center justify-center transition-all duration-200 cursor-pointer"
                 style={{ border: "1px solid rgba(197,160,89,0.35)", color: "#C5A059", background: "transparent" }}
                 onMouseEnter={(e) => { const b = e.currentTarget as HTMLButtonElement; b.style.background = "#C5A059"; b.style.color = "#fff"; }}
                 onMouseLeave={(e) => { const b = e.currentTarget as HTMLButtonElement; b.style.background = "transparent"; b.style.color = "#C5A059"; }}
               >
-                <ChevronLeft size={16} strokeWidth={2} />
+                <ChevronLeft size={14} strokeWidth={2} />
               </button>
 
               <div className="flex items-center gap-1.5">
@@ -246,8 +246,8 @@ export default function Testimonials() {
                     suppressHydrationWarning
                     className="rounded-full transition-all duration-300"
                     style={{
-                      height: 5,
-                      width: i === currentIndex ? 22 : 5,
+                      height: 4,
+                      width: i === currentIndex ? 18 : 4,
                       background: i === currentIndex ? "#C5A059" : "#D9CEBD",
                       border: "none",
                       cursor: "pointer",
@@ -261,19 +261,19 @@ export default function Testimonials() {
                 onClick={nextSlide}
                 aria-label="Next"
                 suppressHydrationWarning
-                className="w-10 h-10 rounded-full flex items-center justify-center transition-all duration-200"
+                className="w-8 h-8 rounded-full flex items-center justify-center transition-all duration-200 cursor-pointer"
                 style={{ border: "1px solid rgba(197,160,89,0.35)", color: "#C5A059", background: "transparent" }}
                 onMouseEnter={(e) => { const b = e.currentTarget as HTMLButtonElement; b.style.background = "#C5A059"; b.style.color = "#fff"; }}
                 onMouseLeave={(e) => { const b = e.currentTarget as HTMLButtonElement; b.style.background = "transparent"; b.style.color = "#C5A059"; }}
               >
-                <ChevronRight size={16} strokeWidth={2} />
+                <ChevronRight size={14} strokeWidth={2} />
               </button>
             </div>
           </div>
 
           {/* Name strip */}
           <div
-            className="hidden md:grid mt-14"
+            className="hidden md:grid mt-8"
             style={{
               gridTemplateColumns: `repeat(${testimonials.length}, 1fr)`,
               borderTop: "1px solid rgba(197,160,89,0.12)",
@@ -284,7 +284,7 @@ export default function Testimonials() {
               <button
                 key={i}
                 onClick={() => goTo(i)}
-                className="py-5 px-3 text-center transition-colors duration-200 cursor-pointer"
+                className="py-3 px-2 text-center transition-colors duration-200 cursor-pointer"
                 style={{
                   background: i === currentIndex ? "rgba(197,160,89,0.06)" : "transparent",
                   borderRight: i < testimonials.length - 1 ? "1px solid rgba(197,160,89,0.12)" : "none",
@@ -294,11 +294,11 @@ export default function Testimonials() {
                 <p className="font-poppins font-semibold text-[11px] mb-0.5" style={{ color: "#1C1812" }}>
                   {t.name.split(" ")[0]}
                 </p>
-                <p className="font-poppins text-[10px] uppercase tracking-wider" style={{ color: "#B8916A" }}>
+                <p className="font-poppins text-[9px] uppercase tracking-wider" style={{ color: "#B8916A" }}>
                   {t.role.split(",")[0]}
                 </p>
                 <div
-                  className="w-1 h-1 rounded-full mx-auto mt-1.5 transition-opacity duration-200"
+                  className="w-1 h-1 rounded-full mx-auto mt-1 transition-opacity duration-200"
                   style={{ background: "#C5A059", opacity: i === currentIndex ? 1 : 0 }}
                 />
               </button>
@@ -319,19 +319,19 @@ export default function Testimonials() {
       </section>
 
       {/* ── FAQ ──────────────────────────────────────────────── */}
-      <section className="w-full py-16 md:py-24" style={{ background: "#FFFFFF" }}>
+      <section className="w-full py-12 md:py-16" style={{ background: "#FFFFFF" }}>
         <div className="max-w-3xl mx-auto px-6">
 
           {/* Header */}
-          <div className="text-center mb-14">
+          <div className="text-center mb-10">
             <p
-              className="font-poppins text-xs uppercase tracking-[0.18em] mb-4"
+              className="font-poppins text-xs uppercase tracking-[0.18em] mb-3"
               style={{ color: "#B8916A" }}
             >
               Got Questions?
             </p>
             <h2
-              className="font-playfair text-4xl md:text-5xl font-normal"
+              className="font-playfair text-3xl md:text-4xl font-normal"
               style={{ color: "#1C1812" }}
             >
               Frequently Asked{" "}
@@ -340,13 +340,13 @@ export default function Testimonials() {
               </span>
             </h2>
             <div
-              className="w-12 h-px mx-auto mt-5"
+              className="w-12 h-px mx-auto mt-4"
               style={{ background: "#C5A059", opacity: 0.5 }}
             />
           </div>
 
           {/* Accordion */}
-          <div className="flex flex-col gap-3">
+          <div className="flex flex-col gap-2.5">
             {faqs.map((faq, i) => (
               <div
                 key={i}
@@ -361,7 +361,7 @@ export default function Testimonials() {
                 {/* Question row */}
                 <button
                   onClick={() => toggleFaq(i)}
-                  className="w-full flex items-center justify-between gap-4 text-center px-7 py-5 transition-colors duration-200"
+                  className="w-full flex items-center justify-between gap-4 text-center px-6 py-4 transition-colors duration-200"
                   style={{ background: "transparent", outline: "none" }}
                 >
                   <span
@@ -388,15 +388,15 @@ export default function Testimonials() {
                 {/* Answer */}
                 {openFaq === i && (
                   <div
-                    className="px-7 pb-6"
+                    className="px-6 pb-5"
                     style={{ animation: "faqOpen 0.3s ease both" }}
                   >
                     <div
-                      className="w-8 h-px mb-4 mx-auto"
+                      className="w-8 h-px mb-3 mx-auto"
                       style={{ background: "#C5A059", opacity: 0.4 }}
                     />
                     <p
-                      className="font-poppins text-sm leading-relaxed text-center"
+                      className="font-poppins text-sm leading-normal text-center"
                       style={{ color: "#4A3F32" }}
                     >
                       {faq.answer}
@@ -408,7 +408,7 @@ export default function Testimonials() {
           </div>
 
           {/* Bottom CTA */}
-          <div className="text-center mt-14">
+          <div className="text-center mt-10">
             <p
               className="font-poppins text-sm mb-5"
               style={{ color: "#7A6A58" }}

@@ -29,7 +29,7 @@ export default function ProjectAbout({
   const showLeftColumn = showVision || hasDetailsLeft;
 
   return (
-    <section className="py-20 sm:py-24 bg-[#FDFCFB] relative overflow-hidden">
+    <section className="py-12 sm:py-16 bg-[#FDFCFB] relative overflow-hidden">
       {/* Background Soft Orbits / Ambient Glow */}
       <div className="absolute inset-0 z-0 pointer-events-none">
         <div className="absolute top-1/4 left-1/10 w-[300px] h-[300px] bg-[#C5A059]/5 rounded-full blur-[80px]" />
@@ -109,7 +109,7 @@ export default function ProjectAbout({
                   );
                 })()}
 
-                <p className="mt-8 text-black/45 text-sm uppercase tracking-[0.25em] font-medium font-clagio leading-loose">
+                <p className="mt-6 text-black/45 text-sm uppercase tracking-[0.25em] font-medium font-clagio leading-normal">
                   &ldquo;Rooted in values, built for generations.&rdquo;
                 </p>
               </motion.div>
@@ -124,14 +124,14 @@ export default function ProjectAbout({
             transition={{ duration: 0.9, delay: 0.2 }}
             className={
               showLeftColumn
-                ? "lg:col-span-7 space-y-6 text-black/80 font-light text-base sm:text-lg leading-relaxed"
-                : "lg:col-span-8 lg:col-start-3 space-y-6 text-black/80 font-light text-base sm:text-lg leading-relaxed"
+                ? "lg:col-span-7 space-y-4 text-black/80 font-light text-base sm:text-lg leading-normal"
+                : "lg:col-span-8 lg:col-start-3 space-y-4 text-black/80 font-light text-base sm:text-lg leading-normal"
             }
           >
-            <p className="border-l-2 border-[#C5A059]/30 pl-6 md:pl-8 italic text-black/90 font-normal">
+            <p className="border-l-2 border-[#C5A059]/30 pl-5 md:pl-6 italic text-black/90 font-normal leading-snug">
               {tagline}
             </p>
-            <div className="pt-2 space-y-4 font-light text-base sm:text-lg leading-relaxed text-justify">
+            <div className="pt-1 space-y-3 font-light text-base sm:text-lg leading-normal text-justify">
               {description.split("\n\n").map((para, index) => (
                 <p key={index}>{para}</p>
               ))}
