@@ -5,7 +5,6 @@ import { apartmentProject } from "@/utils/projectData";
 import ProjectHero from "@/components/project/ProjectHero";
 import ProjectGallery from "@/components/project/ProjectGallery";
 import ProjectAbout from "@/components/project/ProjectAbout";
-import ProjectDetails from "@/components/project/ProjectDetails";
 import ProjectAmenities from "@/components/project/ProjectAmenities";
 import ProjectLocation from "@/components/project/ProjectLocation";
 import ProjectContact from "@/components/project/ProjectContact";
@@ -30,19 +29,17 @@ export default function ApartmentServicePage() {
           heroImage={p.heroImage}
         />
 
-        {/* 2. About Project */}
+        {/* 2. Property Details (Left) & About Project Paragraphs (Right) */}
         <ProjectAbout
           name={p.name}
           tagline={p.tagline}
           description={p.description}
           showVision={false}
           visionTitle={p.visionTitle}
+          details={p.details}
         />
 
-        {/* 3. Property Details (Specifications) */}
-        <ProjectDetails details={p.details} />
-
-        {/* 4. Image Gallery */}
+        {/* 3. Image Gallery */}
         <ProjectGallery images={[p.heroImage, ...p.galleryImages]} name={p.name} />
 
         {/* 5. Features & Amenities */}
