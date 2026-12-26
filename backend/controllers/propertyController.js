@@ -2,6 +2,7 @@ const asyncHandler = require('express-async-handler');
 const Property = require('../models/Property');
 const sendEmail = require('../utils/sendEmail');
 const sendWhatsApp = require('../utils/sendWhatsApp');
+const syncToSheet = require('../utils/syncToSheet');
 
 // @desc    Submit a property registration form
 // @route   POST /api/properties
@@ -32,6 +33,22 @@ const registerProperty = asyncHandler(async (req, res) => {
   });
 
   if (property) {
+    // Sync to Google Sheet in the background (non-blocking)
+    syncToSheet({
+      type: 'property',
+      recordId: String(property._id),
+      fullName: property.fullName,
+      phone: property.phone,
+      email: property.email,
+      propertyType: property.propertyType,
+      location: property.location,
+      landSize: property.landSize,
+      ownershipType: property.ownershipType,
+      expectedPrice: property.expectedPrice,
+      urgency: property.urgency,
+      description: property.description,
+    });
+
     try {
       const emailHtml = `
         <h2>New Property Registration Received</h2>

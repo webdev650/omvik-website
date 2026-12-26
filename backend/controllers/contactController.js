@@ -2,11 +2,25 @@ const asyncHandler = require('express-async-handler');
 const Contact = require('../models/Contact');
 const sendEmail = require('../utils/sendEmail');
 const sendWhatsApp = require('../utils/sendWhatsApp');
+const syncToSheet = require('../utils/syncToSheet');
 // @desc    Submit a contact form
 // @route   POST /api/contact
 // @access  Public
 const submitContactForm = asyncHandler(async (req, res) => {
-  const { name, email, phone, subject, message, city, interestedIn, budgetRange, purchaseTimeline } = req.body;
+  const {
+    name,
+    email,
+    phone,
+    subject,
+    message,
+    city,
+    interestedLocation,
+    yourLocation,
+    interestedIn,
+    budgetRange,
+    purchaseTimeline,
+    bookConsultation,
+  } = req.body;
 
   const contact = await Contact.create({
     name,
@@ -15,12 +29,31 @@ const submitContactForm = asyncHandler(async (req, res) => {
     subject: subject || 'Consultation Request',
     message,
     city,
+    interestedLocation,
+    yourLocation,
     interestedIn,
     budgetRange,
     purchaseTimeline,
   });
 
   if (contact) {
+    // Sync to Google Sheet in the background (non-blocking)
+    syncToSheet({
+      type: 'lead',
+      recordId: String(contact._id),
+      name: contact.name,
+      phone: contact.phone,
+      email: contact.email,
+      city: contact.city,
+      interestedLocation: contact.interestedLocation || '',
+      yourLocation: contact.yourLocation || '',
+      interestedIn: contact.interestedIn,
+      budgetRange: contact.budgetRange,
+      purchaseTimeline: contact.purchaseTimeline,
+      message: contact.message,
+      bookConsultation: bookConsultation || contact.subject || 'Consultation Request',
+    });
+
     // Send email notification (Fail silently if email fails so user still gets 201 response)
     try {
       const emailHtml = `

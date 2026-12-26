@@ -23,6 +23,8 @@ const contactSchema = mongoose.Schema(
       required: [true, 'Please add a message'],
     },
     city: String,
+    interestedLocation: String,
+    yourLocation: String,
     interestedIn: String,
     budgetRange: String,
     purchaseTimeline: String,
