@@ -92,12 +92,15 @@ export default function AdminPropertiesPage() {
             <div className="pt-24 sm:pt-32 md:pt-40 lg:pt-48 pb-20 sm:pb-24 px-6 max-w-7xl mx-auto relative z-10">
                 <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-12 gap-6">
                     <div>
-                        <div className="flex items-center gap-6 mb-6 border-b border-black/5 pb-2">
-                            <Link href="/admin/leads" className="text-black/40 hover:text-black font-clagio font-medium tracking-wider text-sm transition-colors">
+                        <div className="flex items-center gap-6 mb-6 border-b border-black/5 pb-2 overflow-x-auto">
+                            <Link href="/admin/leads" className="text-black/40 hover:text-black font-clagio font-medium tracking-wider text-sm transition-colors whitespace-nowrap">
                                 GENERAL LEADS
                             </Link>
-                            <Link href="/admin/properties" className="text-black font-clagio font-medium tracking-wider text-sm border-b-2 border-black pb-2 -mb-[3px]">
+                            <Link href="/admin/properties" className="text-black font-clagio font-medium tracking-wider text-sm border-b-2 border-black pb-2 -mb-[3px] whitespace-nowrap">
                                 PROPERTY REGISTRATIONS
+                            </Link>
+                            <Link href="/admin/visitors" className="text-black/40 hover:text-black font-clagio font-medium tracking-wider text-sm transition-colors whitespace-nowrap">
+                                VISITOR REPORT
                             </Link>
                         </div>
                         <motion.h1 

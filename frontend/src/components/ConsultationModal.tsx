@@ -5,6 +5,7 @@ import { X } from "lucide-react";
 import { useState } from "react";
 import api from "@/utils/api";
 import { toast } from "react-hot-toast";
+import { getExistingVisitorId } from "@/utils/visitor";
 
 interface ApiError {
   response?: {
@@ -46,6 +47,7 @@ export default function ConsultationModal({ isOpen, onClose }: ConsultationModal
         budgetRange: formData.budgetRange,
         purchaseTimeline: formData.purchaseTimeline,
         message: formData.message,
+        visitorId: getExistingVisitorId() || undefined,
       });
 
       toast.success("Consultation request sent successfully!");

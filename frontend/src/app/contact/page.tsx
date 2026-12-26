@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { MapPin, Phone, Mail, CheckCircle2, Loader2, Calendar, Building2 } from "lucide-react";
 import api from "@/utils/api";
 import { toast } from "react-hot-toast";
+import { getExistingVisitorId } from "@/utils/visitor";
 
 interface ApiError {
   response?: {
@@ -74,6 +75,7 @@ function ContactFormInner({ isMobile }: { isMobile: boolean }) {
       await api.post("/contact", {
         ...formData,
         subject: formData.subject || (isSiteVisit ? "Book Site Visit" : "General Inquiry"),
+        visitorId: getExistingVisitorId() || undefined,
       });
       setStatus("success");
       toast.success(isSiteVisit ? "Site Visit Request Sent!" : "Inquiry sent successfully");

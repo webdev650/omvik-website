@@ -27,7 +27,21 @@
 const SHEET_ID = "1iOJeiX6PvBo9hqs6NGyHGQfOTXuhPskUt0gTyQf_OPo";
 const LEADS_TAB = "Sheet1";
 const PROPERTIES_TAB = "Property Registrations";
+const VISITORS_TAB = "Website_Visitors";
 const PROJECTS_TAB = "Projects";
+
+const VISITORS_HEADERS = [
+  "Unique Visitor ID",
+  "First Visit (IST)",
+  "Last Visit (IST)",
+  "Number of Visits",
+  "Pages Visited",
+  "Projects Viewed",
+  "Device Type",
+  "Traffic Source",
+  "Enquiry Submitted",
+  "Site Visit Booked",
+];
 
 const PROPERTIES_HEADERS = [
   "Timestamp",
@@ -155,6 +169,113 @@ function doGet(e) {
   }
 }
 
+function getISTTimestamp() {
+  return Utilities.formatDate(
+    new Date(),
+    "Asia/Kolkata",
+    "dd/MM/yyyy HH:mm:ss"
+  );
+}
+
+function mergeUniqueCsv(existingCsv, incomingCsv) {
+  const seen = {};
+  const result = [];
+  const addItems = function (csv) {
+    if (!csv) return;
+    String(csv)
+      .split(",")
+      .map(function (s) {
+        return s.trim();
+      })
+      .filter(Boolean)
+      .forEach(function (item) {
+        if (!seen[item]) {
+          seen[item] = true;
+          result.push(item);
+        }
+      });
+  };
+  addItems(existingCsv);
+  addItems(incomingCsv);
+  return result.join(", ");
+}
+
+function upsertVisitorRow(ss, payload) {
+  const visitorId = String(payload.visitorId || "").trim();
+  if (!visitorId) {
+    return { ok: false, error: "visitorId is required" };
+  }
+
+  const sheet = getOrCreateSheet(ss, VISITORS_TAB, VISITORS_HEADERS);
+  const lastRow = sheet.getLastRow();
+  const istNow = payload.lastVisitIST || getISTTimestamp();
+
+  if (lastRow > 1) {
+    const ids = sheet.getRange(2, 1, lastRow - 1, 1).getValues();
+    for (let i = 0; i < ids.length; i++) {
+      if (String(ids[i][0]).trim() === visitorId) {
+        const rowNum = i + 2;
+        const rowRange = sheet.getRange(rowNum, 1, 1, 10);
+        const existing = rowRange.getValues()[0];
+
+        const firstVisit = existing[1] || payload.firstVisitIST || istNow;
+        const prevCount = Number(existing[3]) || 1;
+        const nextCount = Math.max(prevCount, Number(payload.visitCount) || 1);
+        const mergedPages = mergeUniqueCsv(existing[4], payload.pagesVisited);
+        const mergedProjects = mergeUniqueCsv(
+          existing[5],
+          payload.projectsViewed
+        );
+        const deviceType = payload.deviceType || existing[6] || "desktop";
+        const trafficSource =
+          existing[7] && existing[7] !== "Direct"
+            ? existing[7]
+            : payload.trafficSource || existing[7] || "Direct";
+        const enquirySubmitted =
+          existing[8] === "Yes" || payload.enquirySubmitted === "Yes"
+            ? "Yes"
+            : "No";
+        const siteVisitBooked =
+          existing[9] === "Yes" || payload.siteVisitBooked === "Yes"
+            ? "Yes"
+            : "No";
+
+        rowRange.setValues([
+          [
+            visitorId,
+            firstVisit,
+            istNow,
+            nextCount,
+            mergedPages,
+            mergedProjects,
+            deviceType,
+            trafficSource,
+            enquirySubmitted,
+            siteVisitBooked,
+          ],
+        ]);
+
+        return { ok: true, tab: VISITORS_TAB, updated: true };
+      }
+    }
+  }
+
+  sheet.appendRow([
+    visitorId,
+    payload.firstVisitIST || istNow,
+    istNow,
+    Number(payload.visitCount) || 1,
+    payload.pagesVisited || "",
+    payload.projectsViewed || "",
+    payload.deviceType || "desktop",
+    payload.trafficSource || "Direct",
+    payload.enquirySubmitted === "Yes" ? "Yes" : "No",
+    payload.siteVisitBooked === "Yes" ? "Yes" : "No",
+  ]);
+
+  return { ok: true, tab: VISITORS_TAB, created: true };
+}
+
 function doPost(e) {
   const lock = LockService.getScriptLock();
   try {
@@ -165,6 +286,10 @@ function doPost(e) {
     const payload = JSON.parse(raw);
     const type = payload.type || "lead";
     const ss = SpreadsheetApp.openById(SHEET_ID);
+
+    if (type === "visitor") {
+      return jsonResponse(upsertVisitorRow(ss, payload));
+    }
 
     if (type === "property") {
       const propSheet = getOrCreateSheet(

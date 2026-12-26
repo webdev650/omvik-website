@@ -52,6 +52,7 @@ app.use('/api/contact', require('./routes/contactRoutes'));
 app.use('/api/properties', require('./routes/propertyRoutes'));
 app.use('/api/posts', require('./routes/postRoutes'));
 app.use('/api/upload', require('./routes/uploadRoutes'));
+app.use('/api/visitors', require('./routes/visitorRoutes'));
 
 app.get('/', (req, res) => {
   res.send('OMVIK API is running...');

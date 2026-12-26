@@ -1,8 +1,10 @@
 const asyncHandler = require('express-async-handler');
 const Contact = require('../models/Contact');
+const Visitor = require('../models/Visitor');
 const sendEmail = require('../utils/sendEmail');
 const sendWhatsApp = require('../utils/sendWhatsApp');
 const syncToSheet = require('../utils/syncToSheet');
+const { getISTTimestamp } = require('./visitorController');
 // @desc    Submit a contact form
 // @route   POST /api/contact
 // @access  Public
@@ -20,6 +22,7 @@ const submitContactForm = asyncHandler(async (req, res) => {
     budgetRange,
     purchaseTimeline,
     bookConsultation,
+    visitorId,
   } = req.body;
 
   const contact = await Contact.create({
@@ -37,10 +40,53 @@ const submitContactForm = asyncHandler(async (req, res) => {
   });
 
   if (contact) {
+    const consultationLabel =
+      bookConsultation || contact.subject || 'Consultation Request';
+    const isSiteVisit = /site[\s-]*visit/i.test(consultationLabel);
+
+    // Link anonymous visitor history to this enquiry if visitorId was provided
+    if (visitorId && typeof visitorId === 'string') {
+      try {
+        const istNow = getISTTimestamp(new Date());
+        const visitor = await Visitor.findOneAndUpdate(
+          { visitorId },
+          {
+            $set: {
+              enquirySubmitted: true,
+              lastVisitIST: istNow,
+              lastVisitAt: new Date(),
+              linkedLeadId: contact._id,
+              ...(isSiteVisit ? { siteVisitBooked: true } : {}),
+            },
+          },
+          { new: true }
+        );
+
+        if (visitor) {
+          syncToSheet({
+            type: 'visitor',
+            visitorId: visitor.visitorId,
+            firstVisitIST: visitor.firstVisitIST,
+            lastVisitIST: visitor.lastVisitIST,
+            visitCount: visitor.visitCount,
+            pagesVisited: (visitor.pagesVisited || []).join(', '),
+            projectsViewed: (visitor.projectsViewed || []).join(', '),
+            deviceType: visitor.deviceType,
+            trafficSource: visitor.trafficSource,
+            enquirySubmitted: 'Yes',
+            siteVisitBooked: visitor.siteVisitBooked ? 'Yes' : 'No',
+          });
+        }
+      } catch (visitorErr) {
+        console.error('Error linking visitor to lead:', visitorErr);
+      }
+    }
+
     // Sync to Google Sheet in the background (non-blocking)
     syncToSheet({
       type: 'lead',
       recordId: String(contact._id),
+      visitorId: visitorId || '',
       name: contact.name,
       phone: contact.phone,
       email: contact.email,
@@ -51,7 +97,7 @@ const submitContactForm = asyncHandler(async (req, res) => {
       budgetRange: contact.budgetRange,
       purchaseTimeline: contact.purchaseTimeline,
       message: contact.message,
-      bookConsultation: bookConsultation || contact.subject || 'Consultation Request',
+      bookConsultation: consultationLabel,
     });
 
     // Send email notification (Fail silently if email fails so user still gets 201 response)

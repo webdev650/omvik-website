@@ -14,6 +14,7 @@ import Navigation from "@/components/Navigation";
 import Testimonials from "@/components/Testimonials";
 import Footer from "@/components/Footer";
 import WakeUpBackend from "@/components/WakeUpBackend";
+import VisitorTracker from "@/components/VisitorTracker";
 
 const inter = Inter({
   variable: "--font-sans",
@@ -119,6 +120,7 @@ export default function RootLayout({
           <BackToTop />
           <SectionNavigation />
           <WakeUpBackend />
+          <VisitorTracker />
         </SmoothScroll>
       </body>
     </html>
