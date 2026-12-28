@@ -63,8 +63,8 @@ export default function Navigation() {
     return (
         <>
             <nav className={`fixed top-0 w-full z-[10010] transition-all duration-500 px-6 md:px-12 flex justify-between items-center ${scrolled
-                ? "py-3 md:py-4 bg-[#FDFCFB]/80 backdrop-blur-xl border-b border-black/5 shadow-sm"
-                : "pt-0 pb-2"
+                ? "py-3 md:py-3.5 bg-[#FDFCFB]/85 backdrop-blur-xl border-b border-black/5 shadow-sm"
+                : "py-2 md:py-3"
                 }`}>
                 <Link href="/" prefetch={true} aria-label="Home" className="flex items-center relative z-50 group">
                     <div className="flex flex-col">
@@ -73,24 +73,24 @@ export default function Navigation() {
                             alt="OMVIK Logo"
                             width={140}
                             height={140}
-                            className={`object-contain transition-all duration-700 w-20 sm:w-24 md:w-32 lg:w-36 mix-blend-multiply ${scrolled ? "scale-90" : "scale-100"} ${isOpen ? "brightness-0 invert" : ""}`}
+                            className={`object-contain transition-all duration-700 w-20 sm:w-24 md:w-28 lg:w-32 mix-blend-multiply ${scrolled ? "scale-95" : "scale-100"} ${isOpen ? "brightness-0 invert" : ""}`}
                             priority
                         />
                         <motion.div
                             initial={{ width: 0 }}
                             animate={{ width: scrolled ? "80%" : "100%" }}
                             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-                            className="h-[1px] bg-black/10 mt-2 self-start"
+                            className="h-[1px] bg-black/10 mt-1.5 self-start"
                         />
                     </div>
                 </Link>
 
-                {/* Desktop Links - True Centered */}
-                <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 items-center space-x-6 lg:space-x-10 text-[10px] uppercase tracking-[0.3em] text-black font-clagio font-medium transition-all">
+                {/* Desktop Links - True Centered & Single-Line Aligned */}
+                <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 items-center gap-7 lg:gap-10 text-[10px] uppercase tracking-[0.3em] text-black font-clagio font-medium transition-all">
                     <Link
                         href="/services"
                         prefetch={true}
-                        className={`zenith-link-hover hover:opacity-100 transition-opacity whitespace-nowrap ${
+                        className={`zenith-link-hover inline-flex items-center leading-none py-1 hover:opacity-100 transition-opacity whitespace-nowrap ${
                             pathname.startsWith("/services") ? "text-[#e8692b] font-semibold" : ""
                         }`}
                     >
@@ -100,7 +100,7 @@ export default function Navigation() {
                     <Link
                         href="/about"
                         prefetch={true}
-                        className={`zenith-link-hover hover:opacity-100 transition-opacity whitespace-nowrap ${
+                        className={`zenith-link-hover inline-flex items-center leading-none py-1 hover:opacity-100 transition-opacity whitespace-nowrap ${
                             pathname.startsWith("/about") ? "text-[#e8692b] font-semibold" : ""
                         }`}
                     >
@@ -110,7 +110,7 @@ export default function Navigation() {
                     {/* Ground Report Dropdown */}
                     <div
                         ref={dropdownRef}
-                        className="relative py-3"
+                        className="relative flex items-center py-2"
                         onMouseEnter={() => setGroundReportOpen(true)}
                         onMouseLeave={() => setGroundReportOpen(false)}
                     >
@@ -120,16 +120,16 @@ export default function Navigation() {
                                 e.preventDefault();
                                 setGroundReportOpen((prev) => !prev);
                             }}
-                            className={`flex items-center gap-1.5 zenith-link-hover transition-colors whitespace-nowrap uppercase tracking-[0.3em] font-clagio focus-visible:ring-2 focus-visible:ring-[#e8692b] focus-visible:outline-none cursor-pointer ${
+                            className={`inline-flex items-center gap-1.5 leading-none py-1 transition-colors whitespace-nowrap uppercase tracking-[0.3em] font-clagio focus-visible:ring-2 focus-visible:ring-[#e8692b] focus-visible:outline-none cursor-pointer ${
                                 isGroundReportActive ? "text-[#e8692b] font-semibold" : "text-black"
                             }`}
                             aria-expanded={groundReportOpen}
                             aria-haspopup="true"
                         >
-                            <span>Ground Report</span>
+                            <span className="zenith-link-hover">Ground Report</span>
                             <ChevronDown
                                 size={12}
-                                className={`transition-transform duration-300 ${
+                                className={`shrink-0 transition-transform duration-300 ${
                                     groundReportOpen ? "rotate-180 text-[#e8692b]" : "opacity-60"
                                 }`}
                             />
@@ -181,7 +181,7 @@ export default function Navigation() {
                     <Link
                         href="/contact"
                         prefetch={true}
-                        className={`zenith-link-hover hover:opacity-100 transition-opacity whitespace-nowrap ${
+                        className={`zenith-link-hover inline-flex items-center leading-none py-1 hover:opacity-100 transition-opacity whitespace-nowrap ${
                             pathname.startsWith("/contact") ? "text-[#e8692b] font-semibold" : ""
                         }`}
                     >
